@@ -1,0 +1,1407 @@
+﻿check,passed
+Clinical stage PASS,True
+Q01 source audit PASS,True
+26 clinical datasets,True
+Clinical builder locked,True
+Q01 complete unique sex-area-year keys,True
+Q01 actual public counts positive integers,True
+Q01 yes plus no counts,True
+05_res_q01: finite nonnegative,True
+05_res_q01: public counts preserved,True
+05_res_q01: prefecture totals,True
+06_res_bounded_q01: finite nonnegative,True
+06_res_bounded_q01: public counts preserved,True
+06_res_bounded_q01: prefecture totals,True
+06_res_bounded_q01: public intervals,True
+Q01 counts cover every raw row,True
+Prefecture source hash inputs/raw/2018/bmi_pref.xlsx,True
+Prefecture source hash inputs/raw/2018/hba1c_pref.xlsx,True
+Prefecture source hash inputs/raw/2018/egfr_pref.xlsx,True
+Prefecture source hash inputs/raw/2018/hemoglobin_pref.xlsx,True
+Prefecture source hash inputs/raw/2018/sbp_pref.xlsx,True
+Prefecture source hash inputs/raw/2018/urine_pref.xlsx,True
+Prefecture source hash inputs/raw/2019/bmi_pref.xlsx,True
+Prefecture source hash inputs/raw/2019/hba1c_pref.xlsx,True
+Prefecture source hash inputs/raw/2019/egfr_pref.xlsx,True
+Prefecture source hash inputs/raw/2019/hemoglobin_pref.xlsx,True
+Prefecture source hash inputs/raw/2019/sbp_pref.xlsx,True
+Prefecture source hash inputs/raw/2019/urine_pref.xlsx,True
+Prefecture source hash inputs/raw/2020/bmi_pref.xlsx,True
+Prefecture source hash inputs/raw/2020/hba1c_pref.xlsx,True
+Prefecture source hash inputs/raw/2020/egfr_pref.xlsx,True
+Prefecture source hash inputs/raw/2020/hemoglobin_pref.xlsx,True
+Prefecture source hash inputs/raw/2020/sbp_pref.xlsx,True
+Prefecture source hash inputs/raw/2020/urine_pref.xlsx,True
+Prefecture source hash inputs/raw/2021/bmi_pref.xlsx,True
+Prefecture source hash inputs/raw/2021/hba1c_pref.xlsx,True
+Prefecture source hash inputs/raw/2021/egfr_pref.xlsx,True
+Prefecture source hash inputs/raw/2021/hemoglobin_pref.xlsx,True
+Prefecture source hash inputs/raw/2021/sbp_pref.xlsx,True
+Prefecture source hash inputs/raw/2021/urine_pref.xlsx,True
+Prefecture source hash inputs/raw/2022/bmi_pref.xlsx,True
+Prefecture source hash inputs/raw/2022/hba1c_pref.xlsx,True
+Prefecture source hash inputs/raw/2022/egfr_pref.xlsx,True
+Prefecture source hash inputs/raw/2022/hemoglobin_pref.xlsx,True
+Prefecture source hash inputs/raw/2022/sbp_pref.xlsx,True
+Prefecture source hash inputs/raw/2022/urine_pref.xlsx,True
+Prefecture source hash inputs/raw/2023/bmi_pref.xlsx,True
+Prefecture source hash inputs/raw/2023/hba1c_pref.xlsx,True
+Prefecture source hash inputs/raw/2023/egfr_pref.xlsx,True
+Prefecture source hash inputs/raw/2023/hemoglobin_pref.xlsx,True
+Prefecture source hash inputs/raw/2023/sbp_pref.xlsx,True
+Prefecture source hash inputs/raw/2023/urine_pref.xlsx,True
+Q01 rates complete,True
+Uptake numerator/denominator reconstruction,True
+01_one: source panel SHA256,True
+01_one: 2010 rows x 111 columns,True
+01_one: all finite numeric,True
+01_one/eGFR: numerator denominator and rate,True
+01_one/eGFR: E and logE,True
+01_one/eGFR/2018: sumE=sumY,True
+01_one/eGFR/2019: sumE=sumY,True
+01_one/eGFR/2020: sumE=sumY,True
+01_one/eGFR/2021: sumE=sumY,True
+01_one/eGFR/2022: sumE=sumY,True
+01_one/eGFR/2023: sumE=sumY,True
+01_one/BMI: numerator denominator and rate,True
+01_one/BMI: E and logE,True
+01_one/BMI/2018: sumE=sumY,True
+01_one/BMI/2019: sumE=sumY,True
+01_one/BMI/2020: sumE=sumY,True
+01_one/BMI/2021: sumE=sumY,True
+01_one/BMI/2022: sumE=sumY,True
+01_one/BMI/2023: sumE=sumY,True
+01_one/収縮期血圧: numerator denominator and rate,True
+01_one/収縮期血圧: E and logE,True
+01_one/収縮期血圧/2018: sumE=sumY,True
+01_one/収縮期血圧/2019: sumE=sumY,True
+01_one/収縮期血圧/2020: sumE=sumY,True
+01_one/収縮期血圧/2021: sumE=sumY,True
+01_one/収縮期血圧/2022: sumE=sumY,True
+01_one/収縮期血圧/2023: sumE=sumY,True
+01_one/尿蛋白: numerator denominator and rate,True
+01_one/尿蛋白: E and logE,True
+01_one/尿蛋白/2018: sumE=sumY,True
+01_one/尿蛋白/2019: sumE=sumY,True
+01_one/尿蛋白/2020: sumE=sumY,True
+01_one/尿蛋白/2021: sumE=sumY,True
+01_one/尿蛋白/2022: sumE=sumY,True
+01_one/尿蛋白/2023: sumE=sumY,True
+01_one/ヘモグロビン: numerator denominator and rate,True
+01_one/ヘモグロビン: E and logE,True
+01_one/ヘモグロビン/2018: sumE=sumY,True
+01_one/ヘモグロビン/2019: sumE=sumY,True
+01_one/ヘモグロビン/2020: sumE=sumY,True
+01_one/ヘモグロビン/2021: sumE=sumY,True
+01_one/ヘモグロビン/2022: sumE=sumY,True
+01_one/ヘモグロビン/2023: sumE=sumY,True
+01_one/HbA1c: numerator denominator and rate,True
+01_one/HbA1c: E and logE,True
+01_one/HbA1c/2018: sumE=sumY,True
+01_one/HbA1c/2019: sumE=sumY,True
+01_one/HbA1c/2020: sumE=sumY,True
+01_one/HbA1c/2021: sumE=sumY,True
+01_one/HbA1c/2022: sumE=sumY,True
+01_one/HbA1c/2023: sumE=sumY,True
+01_one: saved shape and all data roundtrip,True
+02_one_agefloor: source panel SHA256,True
+02_one_agefloor: 2010 rows x 111 columns,True
+02_one_agefloor: all finite numeric,True
+02_one_agefloor/eGFR: numerator denominator and rate,True
+02_one_agefloor/eGFR: E and logE,True
+02_one_agefloor/eGFR/2018: sumE=sumY,True
+02_one_agefloor/eGFR/2019: sumE=sumY,True
+02_one_agefloor/eGFR/2020: sumE=sumY,True
+02_one_agefloor/eGFR/2021: sumE=sumY,True
+02_one_agefloor/eGFR/2022: sumE=sumY,True
+02_one_agefloor/eGFR/2023: sumE=sumY,True
+02_one_agefloor/BMI: numerator denominator and rate,True
+02_one_agefloor/BMI: E and logE,True
+02_one_agefloor/BMI/2018: sumE=sumY,True
+02_one_agefloor/BMI/2019: sumE=sumY,True
+02_one_agefloor/BMI/2020: sumE=sumY,True
+02_one_agefloor/BMI/2021: sumE=sumY,True
+02_one_agefloor/BMI/2022: sumE=sumY,True
+02_one_agefloor/BMI/2023: sumE=sumY,True
+02_one_agefloor/収縮期血圧: numerator denominator and rate,True
+02_one_agefloor/収縮期血圧: E and logE,True
+02_one_agefloor/収縮期血圧/2018: sumE=sumY,True
+02_one_agefloor/収縮期血圧/2019: sumE=sumY,True
+02_one_agefloor/収縮期血圧/2020: sumE=sumY,True
+02_one_agefloor/収縮期血圧/2021: sumE=sumY,True
+02_one_agefloor/収縮期血圧/2022: sumE=sumY,True
+02_one_agefloor/収縮期血圧/2023: sumE=sumY,True
+02_one_agefloor/尿蛋白: numerator denominator and rate,True
+02_one_agefloor/尿蛋白: E and logE,True
+02_one_agefloor/尿蛋白/2018: sumE=sumY,True
+02_one_agefloor/尿蛋白/2019: sumE=sumY,True
+02_one_agefloor/尿蛋白/2020: sumE=sumY,True
+02_one_agefloor/尿蛋白/2021: sumE=sumY,True
+02_one_agefloor/尿蛋白/2022: sumE=sumY,True
+02_one_agefloor/尿蛋白/2023: sumE=sumY,True
+02_one_agefloor/ヘモグロビン: numerator denominator and rate,True
+02_one_agefloor/ヘモグロビン: E and logE,True
+02_one_agefloor/ヘモグロビン/2018: sumE=sumY,True
+02_one_agefloor/ヘモグロビン/2019: sumE=sumY,True
+02_one_agefloor/ヘモグロビン/2020: sumE=sumY,True
+02_one_agefloor/ヘモグロビン/2021: sumE=sumY,True
+02_one_agefloor/ヘモグロビン/2022: sumE=sumY,True
+02_one_agefloor/ヘモグロビン/2023: sumE=sumY,True
+02_one_agefloor/HbA1c: numerator denominator and rate,True
+02_one_agefloor/HbA1c: E and logE,True
+02_one_agefloor/HbA1c/2018: sumE=sumY,True
+02_one_agefloor/HbA1c/2019: sumE=sumY,True
+02_one_agefloor/HbA1c/2020: sumE=sumY,True
+02_one_agefloor/HbA1c/2021: sumE=sumY,True
+02_one_agefloor/HbA1c/2022: sumE=sumY,True
+02_one_agefloor/HbA1c/2023: sumE=sumY,True
+02_one_agefloor: saved shape and all data roundtrip,True
+03_midpoint45: source panel SHA256,True
+03_midpoint45: 2010 rows x 111 columns,True
+03_midpoint45: all finite numeric,True
+03_midpoint45/eGFR: numerator denominator and rate,True
+03_midpoint45/eGFR: E and logE,True
+03_midpoint45/eGFR/2018: sumE=sumY,True
+03_midpoint45/eGFR/2019: sumE=sumY,True
+03_midpoint45/eGFR/2020: sumE=sumY,True
+03_midpoint45/eGFR/2021: sumE=sumY,True
+03_midpoint45/eGFR/2022: sumE=sumY,True
+03_midpoint45/eGFR/2023: sumE=sumY,True
+03_midpoint45/BMI: numerator denominator and rate,True
+03_midpoint45/BMI: E and logE,True
+03_midpoint45/BMI/2018: sumE=sumY,True
+03_midpoint45/BMI/2019: sumE=sumY,True
+03_midpoint45/BMI/2020: sumE=sumY,True
+03_midpoint45/BMI/2021: sumE=sumY,True
+03_midpoint45/BMI/2022: sumE=sumY,True
+03_midpoint45/BMI/2023: sumE=sumY,True
+03_midpoint45/収縮期血圧: numerator denominator and rate,True
+03_midpoint45/収縮期血圧: E and logE,True
+03_midpoint45/収縮期血圧/2018: sumE=sumY,True
+03_midpoint45/収縮期血圧/2019: sumE=sumY,True
+03_midpoint45/収縮期血圧/2020: sumE=sumY,True
+03_midpoint45/収縮期血圧/2021: sumE=sumY,True
+03_midpoint45/収縮期血圧/2022: sumE=sumY,True
+03_midpoint45/収縮期血圧/2023: sumE=sumY,True
+03_midpoint45/尿蛋白: numerator denominator and rate,True
+03_midpoint45/尿蛋白: E and logE,True
+03_midpoint45/尿蛋白/2018: sumE=sumY,True
+03_midpoint45/尿蛋白/2019: sumE=sumY,True
+03_midpoint45/尿蛋白/2020: sumE=sumY,True
+03_midpoint45/尿蛋白/2021: sumE=sumY,True
+03_midpoint45/尿蛋白/2022: sumE=sumY,True
+03_midpoint45/尿蛋白/2023: sumE=sumY,True
+03_midpoint45/ヘモグロビン: numerator denominator and rate,True
+03_midpoint45/ヘモグロビン: E and logE,True
+03_midpoint45/ヘモグロビン/2018: sumE=sumY,True
+03_midpoint45/ヘモグロビン/2019: sumE=sumY,True
+03_midpoint45/ヘモグロビン/2020: sumE=sumY,True
+03_midpoint45/ヘモグロビン/2021: sumE=sumY,True
+03_midpoint45/ヘモグロビン/2022: sumE=sumY,True
+03_midpoint45/ヘモグロビン/2023: sumE=sumY,True
+03_midpoint45/HbA1c: numerator denominator and rate,True
+03_midpoint45/HbA1c: E and logE,True
+03_midpoint45/HbA1c/2018: sumE=sumY,True
+03_midpoint45/HbA1c/2019: sumE=sumY,True
+03_midpoint45/HbA1c/2020: sumE=sumY,True
+03_midpoint45/HbA1c/2021: sumE=sumY,True
+03_midpoint45/HbA1c/2022: sumE=sumY,True
+03_midpoint45/HbA1c/2023: sumE=sumY,True
+03_midpoint45: saved shape and all data roundtrip,True
+04_res_population: source panel SHA256,True
+04_res_population: 2010 rows x 111 columns,True
+04_res_population: all finite numeric,True
+04_res_population/eGFR: numerator denominator and rate,True
+04_res_population/eGFR: E and logE,True
+04_res_population/eGFR/2018: sumE=sumY,True
+04_res_population/eGFR/2019: sumE=sumY,True
+04_res_population/eGFR/2020: sumE=sumY,True
+04_res_population/eGFR/2021: sumE=sumY,True
+04_res_population/eGFR/2022: sumE=sumY,True
+04_res_population/eGFR/2023: sumE=sumY,True
+04_res_population/BMI: numerator denominator and rate,True
+04_res_population/BMI: E and logE,True
+04_res_population/BMI/2018: sumE=sumY,True
+04_res_population/BMI/2019: sumE=sumY,True
+04_res_population/BMI/2020: sumE=sumY,True
+04_res_population/BMI/2021: sumE=sumY,True
+04_res_population/BMI/2022: sumE=sumY,True
+04_res_population/BMI/2023: sumE=sumY,True
+04_res_population/収縮期血圧: numerator denominator and rate,True
+04_res_population/収縮期血圧: E and logE,True
+04_res_population/収縮期血圧/2018: sumE=sumY,True
+04_res_population/収縮期血圧/2019: sumE=sumY,True
+04_res_population/収縮期血圧/2020: sumE=sumY,True
+04_res_population/収縮期血圧/2021: sumE=sumY,True
+04_res_population/収縮期血圧/2022: sumE=sumY,True
+04_res_population/収縮期血圧/2023: sumE=sumY,True
+04_res_population/尿蛋白: numerator denominator and rate,True
+04_res_population/尿蛋白: E and logE,True
+04_res_population/尿蛋白/2018: sumE=sumY,True
+04_res_population/尿蛋白/2019: sumE=sumY,True
+04_res_population/尿蛋白/2020: sumE=sumY,True
+04_res_population/尿蛋白/2021: sumE=sumY,True
+04_res_population/尿蛋白/2022: sumE=sumY,True
+04_res_population/尿蛋白/2023: sumE=sumY,True
+04_res_population/ヘモグロビン: numerator denominator and rate,True
+04_res_population/ヘモグロビン: E and logE,True
+04_res_population/ヘモグロビン/2018: sumE=sumY,True
+04_res_population/ヘモグロビン/2019: sumE=sumY,True
+04_res_population/ヘモグロビン/2020: sumE=sumY,True
+04_res_population/ヘモグロビン/2021: sumE=sumY,True
+04_res_population/ヘモグロビン/2022: sumE=sumY,True
+04_res_population/ヘモグロビン/2023: sumE=sumY,True
+04_res_population/HbA1c: numerator denominator and rate,True
+04_res_population/HbA1c: E and logE,True
+04_res_population/HbA1c/2018: sumE=sumY,True
+04_res_population/HbA1c/2019: sumE=sumY,True
+04_res_population/HbA1c/2020: sumE=sumY,True
+04_res_population/HbA1c/2021: sumE=sumY,True
+04_res_population/HbA1c/2022: sumE=sumY,True
+04_res_population/HbA1c/2023: sumE=sumY,True
+04_res_population: saved shape and all data roundtrip,True
+05_res_testvolume: source panel SHA256,True
+05_res_q01: 2010 rows x 111 columns,True
+05_res_q01: all finite numeric,True
+05_res_q01/eGFR: numerator denominator and rate,True
+05_res_q01/eGFR: E and logE,True
+05_res_q01/eGFR/2018: sumE=sumY,True
+05_res_q01/eGFR/2019: sumE=sumY,True
+05_res_q01/eGFR/2020: sumE=sumY,True
+05_res_q01/eGFR/2021: sumE=sumY,True
+05_res_q01/eGFR/2022: sumE=sumY,True
+05_res_q01/eGFR/2023: sumE=sumY,True
+05_res_q01/BMI: numerator denominator and rate,True
+05_res_q01/BMI: E and logE,True
+05_res_q01/BMI/2018: sumE=sumY,True
+05_res_q01/BMI/2019: sumE=sumY,True
+05_res_q01/BMI/2020: sumE=sumY,True
+05_res_q01/BMI/2021: sumE=sumY,True
+05_res_q01/BMI/2022: sumE=sumY,True
+05_res_q01/BMI/2023: sumE=sumY,True
+05_res_q01/収縮期血圧: numerator denominator and rate,True
+05_res_q01/収縮期血圧: E and logE,True
+05_res_q01/収縮期血圧/2018: sumE=sumY,True
+05_res_q01/収縮期血圧/2019: sumE=sumY,True
+05_res_q01/収縮期血圧/2020: sumE=sumY,True
+05_res_q01/収縮期血圧/2021: sumE=sumY,True
+05_res_q01/収縮期血圧/2022: sumE=sumY,True
+05_res_q01/収縮期血圧/2023: sumE=sumY,True
+05_res_q01/尿蛋白: numerator denominator and rate,True
+05_res_q01/尿蛋白: E and logE,True
+05_res_q01/尿蛋白/2018: sumE=sumY,True
+05_res_q01/尿蛋白/2019: sumE=sumY,True
+05_res_q01/尿蛋白/2020: sumE=sumY,True
+05_res_q01/尿蛋白/2021: sumE=sumY,True
+05_res_q01/尿蛋白/2022: sumE=sumY,True
+05_res_q01/尿蛋白/2023: sumE=sumY,True
+05_res_q01/ヘモグロビン: numerator denominator and rate,True
+05_res_q01/ヘモグロビン: E and logE,True
+05_res_q01/ヘモグロビン/2018: sumE=sumY,True
+05_res_q01/ヘモグロビン/2019: sumE=sumY,True
+05_res_q01/ヘモグロビン/2020: sumE=sumY,True
+05_res_q01/ヘモグロビン/2021: sumE=sumY,True
+05_res_q01/ヘモグロビン/2022: sumE=sumY,True
+05_res_q01/ヘモグロビン/2023: sumE=sumY,True
+05_res_q01/HbA1c: numerator denominator and rate,True
+05_res_q01/HbA1c: E and logE,True
+05_res_q01/HbA1c/2018: sumE=sumY,True
+05_res_q01/HbA1c/2019: sumE=sumY,True
+05_res_q01/HbA1c/2020: sumE=sumY,True
+05_res_q01/HbA1c/2021: sumE=sumY,True
+05_res_q01/HbA1c/2022: sumE=sumY,True
+05_res_q01/HbA1c/2023: sumE=sumY,True
+05_res_q01: saved shape and all data roundtrip,True
+06_res_bounded_testvolume: source panel SHA256,True
+06_res_bounded_q01: 2010 rows x 111 columns,True
+06_res_bounded_q01: all finite numeric,True
+06_res_bounded_q01/eGFR: numerator denominator and rate,True
+06_res_bounded_q01/eGFR: E and logE,True
+06_res_bounded_q01/eGFR/2018: sumE=sumY,True
+06_res_bounded_q01/eGFR/2019: sumE=sumY,True
+06_res_bounded_q01/eGFR/2020: sumE=sumY,True
+06_res_bounded_q01/eGFR/2021: sumE=sumY,True
+06_res_bounded_q01/eGFR/2022: sumE=sumY,True
+06_res_bounded_q01/eGFR/2023: sumE=sumY,True
+06_res_bounded_q01/BMI: numerator denominator and rate,True
+06_res_bounded_q01/BMI: E and logE,True
+06_res_bounded_q01/BMI/2018: sumE=sumY,True
+06_res_bounded_q01/BMI/2019: sumE=sumY,True
+06_res_bounded_q01/BMI/2020: sumE=sumY,True
+06_res_bounded_q01/BMI/2021: sumE=sumY,True
+06_res_bounded_q01/BMI/2022: sumE=sumY,True
+06_res_bounded_q01/BMI/2023: sumE=sumY,True
+06_res_bounded_q01/収縮期血圧: numerator denominator and rate,True
+06_res_bounded_q01/収縮期血圧: E and logE,True
+06_res_bounded_q01/収縮期血圧/2018: sumE=sumY,True
+06_res_bounded_q01/収縮期血圧/2019: sumE=sumY,True
+06_res_bounded_q01/収縮期血圧/2020: sumE=sumY,True
+06_res_bounded_q01/収縮期血圧/2021: sumE=sumY,True
+06_res_bounded_q01/収縮期血圧/2022: sumE=sumY,True
+06_res_bounded_q01/収縮期血圧/2023: sumE=sumY,True
+06_res_bounded_q01/尿蛋白: numerator denominator and rate,True
+06_res_bounded_q01/尿蛋白: E and logE,True
+06_res_bounded_q01/尿蛋白/2018: sumE=sumY,True
+06_res_bounded_q01/尿蛋白/2019: sumE=sumY,True
+06_res_bounded_q01/尿蛋白/2020: sumE=sumY,True
+06_res_bounded_q01/尿蛋白/2021: sumE=sumY,True
+06_res_bounded_q01/尿蛋白/2022: sumE=sumY,True
+06_res_bounded_q01/尿蛋白/2023: sumE=sumY,True
+06_res_bounded_q01/ヘモグロビン: numerator denominator and rate,True
+06_res_bounded_q01/ヘモグロビン: E and logE,True
+06_res_bounded_q01/ヘモグロビン/2018: sumE=sumY,True
+06_res_bounded_q01/ヘモグロビン/2019: sumE=sumY,True
+06_res_bounded_q01/ヘモグロビン/2020: sumE=sumY,True
+06_res_bounded_q01/ヘモグロビン/2021: sumE=sumY,True
+06_res_bounded_q01/ヘモグロビン/2022: sumE=sumY,True
+06_res_bounded_q01/ヘモグロビン/2023: sumE=sumY,True
+06_res_bounded_q01/HbA1c: numerator denominator and rate,True
+06_res_bounded_q01/HbA1c: E and logE,True
+06_res_bounded_q01/HbA1c/2018: sumE=sumY,True
+06_res_bounded_q01/HbA1c/2019: sumE=sumY,True
+06_res_bounded_q01/HbA1c/2020: sumE=sumY,True
+06_res_bounded_q01/HbA1c/2021: sumE=sumY,True
+06_res_bounded_q01/HbA1c/2022: sumE=sumY,True
+06_res_bounded_q01/HbA1c/2023: sumE=sumY,True
+06_res_bounded_q01: saved shape and all data roundtrip,True
+07_interval_mi_001: source panel SHA256,True
+07_interval_mi_001: 2010 rows x 111 columns,True
+07_interval_mi_001: all finite numeric,True
+07_interval_mi_001/eGFR: numerator denominator and rate,True
+07_interval_mi_001/eGFR: E and logE,True
+07_interval_mi_001/eGFR/2018: sumE=sumY,True
+07_interval_mi_001/eGFR/2019: sumE=sumY,True
+07_interval_mi_001/eGFR/2020: sumE=sumY,True
+07_interval_mi_001/eGFR/2021: sumE=sumY,True
+07_interval_mi_001/eGFR/2022: sumE=sumY,True
+07_interval_mi_001/eGFR/2023: sumE=sumY,True
+07_interval_mi_001/BMI: numerator denominator and rate,True
+07_interval_mi_001/BMI: E and logE,True
+07_interval_mi_001/BMI/2018: sumE=sumY,True
+07_interval_mi_001/BMI/2019: sumE=sumY,True
+07_interval_mi_001/BMI/2020: sumE=sumY,True
+07_interval_mi_001/BMI/2021: sumE=sumY,True
+07_interval_mi_001/BMI/2022: sumE=sumY,True
+07_interval_mi_001/BMI/2023: sumE=sumY,True
+07_interval_mi_001/収縮期血圧: numerator denominator and rate,True
+07_interval_mi_001/収縮期血圧: E and logE,True
+07_interval_mi_001/収縮期血圧/2018: sumE=sumY,True
+07_interval_mi_001/収縮期血圧/2019: sumE=sumY,True
+07_interval_mi_001/収縮期血圧/2020: sumE=sumY,True
+07_interval_mi_001/収縮期血圧/2021: sumE=sumY,True
+07_interval_mi_001/収縮期血圧/2022: sumE=sumY,True
+07_interval_mi_001/収縮期血圧/2023: sumE=sumY,True
+07_interval_mi_001/尿蛋白: numerator denominator and rate,True
+07_interval_mi_001/尿蛋白: E and logE,True
+07_interval_mi_001/尿蛋白/2018: sumE=sumY,True
+07_interval_mi_001/尿蛋白/2019: sumE=sumY,True
+07_interval_mi_001/尿蛋白/2020: sumE=sumY,True
+07_interval_mi_001/尿蛋白/2021: sumE=sumY,True
+07_interval_mi_001/尿蛋白/2022: sumE=sumY,True
+07_interval_mi_001/尿蛋白/2023: sumE=sumY,True
+07_interval_mi_001/ヘモグロビン: numerator denominator and rate,True
+07_interval_mi_001/ヘモグロビン: E and logE,True
+07_interval_mi_001/ヘモグロビン/2018: sumE=sumY,True
+07_interval_mi_001/ヘモグロビン/2019: sumE=sumY,True
+07_interval_mi_001/ヘモグロビン/2020: sumE=sumY,True
+07_interval_mi_001/ヘモグロビン/2021: sumE=sumY,True
+07_interval_mi_001/ヘモグロビン/2022: sumE=sumY,True
+07_interval_mi_001/ヘモグロビン/2023: sumE=sumY,True
+07_interval_mi_001/HbA1c: numerator denominator and rate,True
+07_interval_mi_001/HbA1c: E and logE,True
+07_interval_mi_001/HbA1c/2018: sumE=sumY,True
+07_interval_mi_001/HbA1c/2019: sumE=sumY,True
+07_interval_mi_001/HbA1c/2020: sumE=sumY,True
+07_interval_mi_001/HbA1c/2021: sumE=sumY,True
+07_interval_mi_001/HbA1c/2022: sumE=sumY,True
+07_interval_mi_001/HbA1c/2023: sumE=sumY,True
+07_interval_mi_001: saved shape and all data roundtrip,True
+07_interval_mi_002: source panel SHA256,True
+07_interval_mi_002: 2010 rows x 111 columns,True
+07_interval_mi_002: all finite numeric,True
+07_interval_mi_002/eGFR: numerator denominator and rate,True
+07_interval_mi_002/eGFR: E and logE,True
+07_interval_mi_002/eGFR/2018: sumE=sumY,True
+07_interval_mi_002/eGFR/2019: sumE=sumY,True
+07_interval_mi_002/eGFR/2020: sumE=sumY,True
+07_interval_mi_002/eGFR/2021: sumE=sumY,True
+07_interval_mi_002/eGFR/2022: sumE=sumY,True
+07_interval_mi_002/eGFR/2023: sumE=sumY,True
+07_interval_mi_002/BMI: numerator denominator and rate,True
+07_interval_mi_002/BMI: E and logE,True
+07_interval_mi_002/BMI/2018: sumE=sumY,True
+07_interval_mi_002/BMI/2019: sumE=sumY,True
+07_interval_mi_002/BMI/2020: sumE=sumY,True
+07_interval_mi_002/BMI/2021: sumE=sumY,True
+07_interval_mi_002/BMI/2022: sumE=sumY,True
+07_interval_mi_002/BMI/2023: sumE=sumY,True
+07_interval_mi_002/収縮期血圧: numerator denominator and rate,True
+07_interval_mi_002/収縮期血圧: E and logE,True
+07_interval_mi_002/収縮期血圧/2018: sumE=sumY,True
+07_interval_mi_002/収縮期血圧/2019: sumE=sumY,True
+07_interval_mi_002/収縮期血圧/2020: sumE=sumY,True
+07_interval_mi_002/収縮期血圧/2021: sumE=sumY,True
+07_interval_mi_002/収縮期血圧/2022: sumE=sumY,True
+07_interval_mi_002/収縮期血圧/2023: sumE=sumY,True
+07_interval_mi_002/尿蛋白: numerator denominator and rate,True
+07_interval_mi_002/尿蛋白: E and logE,True
+07_interval_mi_002/尿蛋白/2018: sumE=sumY,True
+07_interval_mi_002/尿蛋白/2019: sumE=sumY,True
+07_interval_mi_002/尿蛋白/2020: sumE=sumY,True
+07_interval_mi_002/尿蛋白/2021: sumE=sumY,True
+07_interval_mi_002/尿蛋白/2022: sumE=sumY,True
+07_interval_mi_002/尿蛋白/2023: sumE=sumY,True
+07_interval_mi_002/ヘモグロビン: numerator denominator and rate,True
+07_interval_mi_002/ヘモグロビン: E and logE,True
+07_interval_mi_002/ヘモグロビン/2018: sumE=sumY,True
+07_interval_mi_002/ヘモグロビン/2019: sumE=sumY,True
+07_interval_mi_002/ヘモグロビン/2020: sumE=sumY,True
+07_interval_mi_002/ヘモグロビン/2021: sumE=sumY,True
+07_interval_mi_002/ヘモグロビン/2022: sumE=sumY,True
+07_interval_mi_002/ヘモグロビン/2023: sumE=sumY,True
+07_interval_mi_002/HbA1c: numerator denominator and rate,True
+07_interval_mi_002/HbA1c: E and logE,True
+07_interval_mi_002/HbA1c/2018: sumE=sumY,True
+07_interval_mi_002/HbA1c/2019: sumE=sumY,True
+07_interval_mi_002/HbA1c/2020: sumE=sumY,True
+07_interval_mi_002/HbA1c/2021: sumE=sumY,True
+07_interval_mi_002/HbA1c/2022: sumE=sumY,True
+07_interval_mi_002/HbA1c/2023: sumE=sumY,True
+07_interval_mi_002: saved shape and all data roundtrip,True
+07_interval_mi_003: source panel SHA256,True
+07_interval_mi_003: 2010 rows x 111 columns,True
+07_interval_mi_003: all finite numeric,True
+07_interval_mi_003/eGFR: numerator denominator and rate,True
+07_interval_mi_003/eGFR: E and logE,True
+07_interval_mi_003/eGFR/2018: sumE=sumY,True
+07_interval_mi_003/eGFR/2019: sumE=sumY,True
+07_interval_mi_003/eGFR/2020: sumE=sumY,True
+07_interval_mi_003/eGFR/2021: sumE=sumY,True
+07_interval_mi_003/eGFR/2022: sumE=sumY,True
+07_interval_mi_003/eGFR/2023: sumE=sumY,True
+07_interval_mi_003/BMI: numerator denominator and rate,True
+07_interval_mi_003/BMI: E and logE,True
+07_interval_mi_003/BMI/2018: sumE=sumY,True
+07_interval_mi_003/BMI/2019: sumE=sumY,True
+07_interval_mi_003/BMI/2020: sumE=sumY,True
+07_interval_mi_003/BMI/2021: sumE=sumY,True
+07_interval_mi_003/BMI/2022: sumE=sumY,True
+07_interval_mi_003/BMI/2023: sumE=sumY,True
+07_interval_mi_003/収縮期血圧: numerator denominator and rate,True
+07_interval_mi_003/収縮期血圧: E and logE,True
+07_interval_mi_003/収縮期血圧/2018: sumE=sumY,True
+07_interval_mi_003/収縮期血圧/2019: sumE=sumY,True
+07_interval_mi_003/収縮期血圧/2020: sumE=sumY,True
+07_interval_mi_003/収縮期血圧/2021: sumE=sumY,True
+07_interval_mi_003/収縮期血圧/2022: sumE=sumY,True
+07_interval_mi_003/収縮期血圧/2023: sumE=sumY,True
+07_interval_mi_003/尿蛋白: numerator denominator and rate,True
+07_interval_mi_003/尿蛋白: E and logE,True
+07_interval_mi_003/尿蛋白/2018: sumE=sumY,True
+07_interval_mi_003/尿蛋白/2019: sumE=sumY,True
+07_interval_mi_003/尿蛋白/2020: sumE=sumY,True
+07_interval_mi_003/尿蛋白/2021: sumE=sumY,True
+07_interval_mi_003/尿蛋白/2022: sumE=sumY,True
+07_interval_mi_003/尿蛋白/2023: sumE=sumY,True
+07_interval_mi_003/ヘモグロビン: numerator denominator and rate,True
+07_interval_mi_003/ヘモグロビン: E and logE,True
+07_interval_mi_003/ヘモグロビン/2018: sumE=sumY,True
+07_interval_mi_003/ヘモグロビン/2019: sumE=sumY,True
+07_interval_mi_003/ヘモグロビン/2020: sumE=sumY,True
+07_interval_mi_003/ヘモグロビン/2021: sumE=sumY,True
+07_interval_mi_003/ヘモグロビン/2022: sumE=sumY,True
+07_interval_mi_003/ヘモグロビン/2023: sumE=sumY,True
+07_interval_mi_003/HbA1c: numerator denominator and rate,True
+07_interval_mi_003/HbA1c: E and logE,True
+07_interval_mi_003/HbA1c/2018: sumE=sumY,True
+07_interval_mi_003/HbA1c/2019: sumE=sumY,True
+07_interval_mi_003/HbA1c/2020: sumE=sumY,True
+07_interval_mi_003/HbA1c/2021: sumE=sumY,True
+07_interval_mi_003/HbA1c/2022: sumE=sumY,True
+07_interval_mi_003/HbA1c/2023: sumE=sumY,True
+07_interval_mi_003: saved shape and all data roundtrip,True
+07_interval_mi_004: source panel SHA256,True
+07_interval_mi_004: 2010 rows x 111 columns,True
+07_interval_mi_004: all finite numeric,True
+07_interval_mi_004/eGFR: numerator denominator and rate,True
+07_interval_mi_004/eGFR: E and logE,True
+07_interval_mi_004/eGFR/2018: sumE=sumY,True
+07_interval_mi_004/eGFR/2019: sumE=sumY,True
+07_interval_mi_004/eGFR/2020: sumE=sumY,True
+07_interval_mi_004/eGFR/2021: sumE=sumY,True
+07_interval_mi_004/eGFR/2022: sumE=sumY,True
+07_interval_mi_004/eGFR/2023: sumE=sumY,True
+07_interval_mi_004/BMI: numerator denominator and rate,True
+07_interval_mi_004/BMI: E and logE,True
+07_interval_mi_004/BMI/2018: sumE=sumY,True
+07_interval_mi_004/BMI/2019: sumE=sumY,True
+07_interval_mi_004/BMI/2020: sumE=sumY,True
+07_interval_mi_004/BMI/2021: sumE=sumY,True
+07_interval_mi_004/BMI/2022: sumE=sumY,True
+07_interval_mi_004/BMI/2023: sumE=sumY,True
+07_interval_mi_004/収縮期血圧: numerator denominator and rate,True
+07_interval_mi_004/収縮期血圧: E and logE,True
+07_interval_mi_004/収縮期血圧/2018: sumE=sumY,True
+07_interval_mi_004/収縮期血圧/2019: sumE=sumY,True
+07_interval_mi_004/収縮期血圧/2020: sumE=sumY,True
+07_interval_mi_004/収縮期血圧/2021: sumE=sumY,True
+07_interval_mi_004/収縮期血圧/2022: sumE=sumY,True
+07_interval_mi_004/収縮期血圧/2023: sumE=sumY,True
+07_interval_mi_004/尿蛋白: numerator denominator and rate,True
+07_interval_mi_004/尿蛋白: E and logE,True
+07_interval_mi_004/尿蛋白/2018: sumE=sumY,True
+07_interval_mi_004/尿蛋白/2019: sumE=sumY,True
+07_interval_mi_004/尿蛋白/2020: sumE=sumY,True
+07_interval_mi_004/尿蛋白/2021: sumE=sumY,True
+07_interval_mi_004/尿蛋白/2022: sumE=sumY,True
+07_interval_mi_004/尿蛋白/2023: sumE=sumY,True
+07_interval_mi_004/ヘモグロビン: numerator denominator and rate,True
+07_interval_mi_004/ヘモグロビン: E and logE,True
+07_interval_mi_004/ヘモグロビン/2018: sumE=sumY,True
+07_interval_mi_004/ヘモグロビン/2019: sumE=sumY,True
+07_interval_mi_004/ヘモグロビン/2020: sumE=sumY,True
+07_interval_mi_004/ヘモグロビン/2021: sumE=sumY,True
+07_interval_mi_004/ヘモグロビン/2022: sumE=sumY,True
+07_interval_mi_004/ヘモグロビン/2023: sumE=sumY,True
+07_interval_mi_004/HbA1c: numerator denominator and rate,True
+07_interval_mi_004/HbA1c: E and logE,True
+07_interval_mi_004/HbA1c/2018: sumE=sumY,True
+07_interval_mi_004/HbA1c/2019: sumE=sumY,True
+07_interval_mi_004/HbA1c/2020: sumE=sumY,True
+07_interval_mi_004/HbA1c/2021: sumE=sumY,True
+07_interval_mi_004/HbA1c/2022: sumE=sumY,True
+07_interval_mi_004/HbA1c/2023: sumE=sumY,True
+07_interval_mi_004: saved shape and all data roundtrip,True
+07_interval_mi_005: source panel SHA256,True
+07_interval_mi_005: 2010 rows x 111 columns,True
+07_interval_mi_005: all finite numeric,True
+07_interval_mi_005/eGFR: numerator denominator and rate,True
+07_interval_mi_005/eGFR: E and logE,True
+07_interval_mi_005/eGFR/2018: sumE=sumY,True
+07_interval_mi_005/eGFR/2019: sumE=sumY,True
+07_interval_mi_005/eGFR/2020: sumE=sumY,True
+07_interval_mi_005/eGFR/2021: sumE=sumY,True
+07_interval_mi_005/eGFR/2022: sumE=sumY,True
+07_interval_mi_005/eGFR/2023: sumE=sumY,True
+07_interval_mi_005/BMI: numerator denominator and rate,True
+07_interval_mi_005/BMI: E and logE,True
+07_interval_mi_005/BMI/2018: sumE=sumY,True
+07_interval_mi_005/BMI/2019: sumE=sumY,True
+07_interval_mi_005/BMI/2020: sumE=sumY,True
+07_interval_mi_005/BMI/2021: sumE=sumY,True
+07_interval_mi_005/BMI/2022: sumE=sumY,True
+07_interval_mi_005/BMI/2023: sumE=sumY,True
+07_interval_mi_005/収縮期血圧: numerator denominator and rate,True
+07_interval_mi_005/収縮期血圧: E and logE,True
+07_interval_mi_005/収縮期血圧/2018: sumE=sumY,True
+07_interval_mi_005/収縮期血圧/2019: sumE=sumY,True
+07_interval_mi_005/収縮期血圧/2020: sumE=sumY,True
+07_interval_mi_005/収縮期血圧/2021: sumE=sumY,True
+07_interval_mi_005/収縮期血圧/2022: sumE=sumY,True
+07_interval_mi_005/収縮期血圧/2023: sumE=sumY,True
+07_interval_mi_005/尿蛋白: numerator denominator and rate,True
+07_interval_mi_005/尿蛋白: E and logE,True
+07_interval_mi_005/尿蛋白/2018: sumE=sumY,True
+07_interval_mi_005/尿蛋白/2019: sumE=sumY,True
+07_interval_mi_005/尿蛋白/2020: sumE=sumY,True
+07_interval_mi_005/尿蛋白/2021: sumE=sumY,True
+07_interval_mi_005/尿蛋白/2022: sumE=sumY,True
+07_interval_mi_005/尿蛋白/2023: sumE=sumY,True
+07_interval_mi_005/ヘモグロビン: numerator denominator and rate,True
+07_interval_mi_005/ヘモグロビン: E and logE,True
+07_interval_mi_005/ヘモグロビン/2018: sumE=sumY,True
+07_interval_mi_005/ヘモグロビン/2019: sumE=sumY,True
+07_interval_mi_005/ヘモグロビン/2020: sumE=sumY,True
+07_interval_mi_005/ヘモグロビン/2021: sumE=sumY,True
+07_interval_mi_005/ヘモグロビン/2022: sumE=sumY,True
+07_interval_mi_005/ヘモグロビン/2023: sumE=sumY,True
+07_interval_mi_005/HbA1c: numerator denominator and rate,True
+07_interval_mi_005/HbA1c: E and logE,True
+07_interval_mi_005/HbA1c/2018: sumE=sumY,True
+07_interval_mi_005/HbA1c/2019: sumE=sumY,True
+07_interval_mi_005/HbA1c/2020: sumE=sumY,True
+07_interval_mi_005/HbA1c/2021: sumE=sumY,True
+07_interval_mi_005/HbA1c/2022: sumE=sumY,True
+07_interval_mi_005/HbA1c/2023: sumE=sumY,True
+07_interval_mi_005: saved shape and all data roundtrip,True
+07_interval_mi_006: source panel SHA256,True
+07_interval_mi_006: 2010 rows x 111 columns,True
+07_interval_mi_006: all finite numeric,True
+07_interval_mi_006/eGFR: numerator denominator and rate,True
+07_interval_mi_006/eGFR: E and logE,True
+07_interval_mi_006/eGFR/2018: sumE=sumY,True
+07_interval_mi_006/eGFR/2019: sumE=sumY,True
+07_interval_mi_006/eGFR/2020: sumE=sumY,True
+07_interval_mi_006/eGFR/2021: sumE=sumY,True
+07_interval_mi_006/eGFR/2022: sumE=sumY,True
+07_interval_mi_006/eGFR/2023: sumE=sumY,True
+07_interval_mi_006/BMI: numerator denominator and rate,True
+07_interval_mi_006/BMI: E and logE,True
+07_interval_mi_006/BMI/2018: sumE=sumY,True
+07_interval_mi_006/BMI/2019: sumE=sumY,True
+07_interval_mi_006/BMI/2020: sumE=sumY,True
+07_interval_mi_006/BMI/2021: sumE=sumY,True
+07_interval_mi_006/BMI/2022: sumE=sumY,True
+07_interval_mi_006/BMI/2023: sumE=sumY,True
+07_interval_mi_006/収縮期血圧: numerator denominator and rate,True
+07_interval_mi_006/収縮期血圧: E and logE,True
+07_interval_mi_006/収縮期血圧/2018: sumE=sumY,True
+07_interval_mi_006/収縮期血圧/2019: sumE=sumY,True
+07_interval_mi_006/収縮期血圧/2020: sumE=sumY,True
+07_interval_mi_006/収縮期血圧/2021: sumE=sumY,True
+07_interval_mi_006/収縮期血圧/2022: sumE=sumY,True
+07_interval_mi_006/収縮期血圧/2023: sumE=sumY,True
+07_interval_mi_006/尿蛋白: numerator denominator and rate,True
+07_interval_mi_006/尿蛋白: E and logE,True
+07_interval_mi_006/尿蛋白/2018: sumE=sumY,True
+07_interval_mi_006/尿蛋白/2019: sumE=sumY,True
+07_interval_mi_006/尿蛋白/2020: sumE=sumY,True
+07_interval_mi_006/尿蛋白/2021: sumE=sumY,True
+07_interval_mi_006/尿蛋白/2022: sumE=sumY,True
+07_interval_mi_006/尿蛋白/2023: sumE=sumY,True
+07_interval_mi_006/ヘモグロビン: numerator denominator and rate,True
+07_interval_mi_006/ヘモグロビン: E and logE,True
+07_interval_mi_006/ヘモグロビン/2018: sumE=sumY,True
+07_interval_mi_006/ヘモグロビン/2019: sumE=sumY,True
+07_interval_mi_006/ヘモグロビン/2020: sumE=sumY,True
+07_interval_mi_006/ヘモグロビン/2021: sumE=sumY,True
+07_interval_mi_006/ヘモグロビン/2022: sumE=sumY,True
+07_interval_mi_006/ヘモグロビン/2023: sumE=sumY,True
+07_interval_mi_006/HbA1c: numerator denominator and rate,True
+07_interval_mi_006/HbA1c: E and logE,True
+07_interval_mi_006/HbA1c/2018: sumE=sumY,True
+07_interval_mi_006/HbA1c/2019: sumE=sumY,True
+07_interval_mi_006/HbA1c/2020: sumE=sumY,True
+07_interval_mi_006/HbA1c/2021: sumE=sumY,True
+07_interval_mi_006/HbA1c/2022: sumE=sumY,True
+07_interval_mi_006/HbA1c/2023: sumE=sumY,True
+07_interval_mi_006: saved shape and all data roundtrip,True
+07_interval_mi_007: source panel SHA256,True
+07_interval_mi_007: 2010 rows x 111 columns,True
+07_interval_mi_007: all finite numeric,True
+07_interval_mi_007/eGFR: numerator denominator and rate,True
+07_interval_mi_007/eGFR: E and logE,True
+07_interval_mi_007/eGFR/2018: sumE=sumY,True
+07_interval_mi_007/eGFR/2019: sumE=sumY,True
+07_interval_mi_007/eGFR/2020: sumE=sumY,True
+07_interval_mi_007/eGFR/2021: sumE=sumY,True
+07_interval_mi_007/eGFR/2022: sumE=sumY,True
+07_interval_mi_007/eGFR/2023: sumE=sumY,True
+07_interval_mi_007/BMI: numerator denominator and rate,True
+07_interval_mi_007/BMI: E and logE,True
+07_interval_mi_007/BMI/2018: sumE=sumY,True
+07_interval_mi_007/BMI/2019: sumE=sumY,True
+07_interval_mi_007/BMI/2020: sumE=sumY,True
+07_interval_mi_007/BMI/2021: sumE=sumY,True
+07_interval_mi_007/BMI/2022: sumE=sumY,True
+07_interval_mi_007/BMI/2023: sumE=sumY,True
+07_interval_mi_007/収縮期血圧: numerator denominator and rate,True
+07_interval_mi_007/収縮期血圧: E and logE,True
+07_interval_mi_007/収縮期血圧/2018: sumE=sumY,True
+07_interval_mi_007/収縮期血圧/2019: sumE=sumY,True
+07_interval_mi_007/収縮期血圧/2020: sumE=sumY,True
+07_interval_mi_007/収縮期血圧/2021: sumE=sumY,True
+07_interval_mi_007/収縮期血圧/2022: sumE=sumY,True
+07_interval_mi_007/収縮期血圧/2023: sumE=sumY,True
+07_interval_mi_007/尿蛋白: numerator denominator and rate,True
+07_interval_mi_007/尿蛋白: E and logE,True
+07_interval_mi_007/尿蛋白/2018: sumE=sumY,True
+07_interval_mi_007/尿蛋白/2019: sumE=sumY,True
+07_interval_mi_007/尿蛋白/2020: sumE=sumY,True
+07_interval_mi_007/尿蛋白/2021: sumE=sumY,True
+07_interval_mi_007/尿蛋白/2022: sumE=sumY,True
+07_interval_mi_007/尿蛋白/2023: sumE=sumY,True
+07_interval_mi_007/ヘモグロビン: numerator denominator and rate,True
+07_interval_mi_007/ヘモグロビン: E and logE,True
+07_interval_mi_007/ヘモグロビン/2018: sumE=sumY,True
+07_interval_mi_007/ヘモグロビン/2019: sumE=sumY,True
+07_interval_mi_007/ヘモグロビン/2020: sumE=sumY,True
+07_interval_mi_007/ヘモグロビン/2021: sumE=sumY,True
+07_interval_mi_007/ヘモグロビン/2022: sumE=sumY,True
+07_interval_mi_007/ヘモグロビン/2023: sumE=sumY,True
+07_interval_mi_007/HbA1c: numerator denominator and rate,True
+07_interval_mi_007/HbA1c: E and logE,True
+07_interval_mi_007/HbA1c/2018: sumE=sumY,True
+07_interval_mi_007/HbA1c/2019: sumE=sumY,True
+07_interval_mi_007/HbA1c/2020: sumE=sumY,True
+07_interval_mi_007/HbA1c/2021: sumE=sumY,True
+07_interval_mi_007/HbA1c/2022: sumE=sumY,True
+07_interval_mi_007/HbA1c/2023: sumE=sumY,True
+07_interval_mi_007: saved shape and all data roundtrip,True
+07_interval_mi_008: source panel SHA256,True
+07_interval_mi_008: 2010 rows x 111 columns,True
+07_interval_mi_008: all finite numeric,True
+07_interval_mi_008/eGFR: numerator denominator and rate,True
+07_interval_mi_008/eGFR: E and logE,True
+07_interval_mi_008/eGFR/2018: sumE=sumY,True
+07_interval_mi_008/eGFR/2019: sumE=sumY,True
+07_interval_mi_008/eGFR/2020: sumE=sumY,True
+07_interval_mi_008/eGFR/2021: sumE=sumY,True
+07_interval_mi_008/eGFR/2022: sumE=sumY,True
+07_interval_mi_008/eGFR/2023: sumE=sumY,True
+07_interval_mi_008/BMI: numerator denominator and rate,True
+07_interval_mi_008/BMI: E and logE,True
+07_interval_mi_008/BMI/2018: sumE=sumY,True
+07_interval_mi_008/BMI/2019: sumE=sumY,True
+07_interval_mi_008/BMI/2020: sumE=sumY,True
+07_interval_mi_008/BMI/2021: sumE=sumY,True
+07_interval_mi_008/BMI/2022: sumE=sumY,True
+07_interval_mi_008/BMI/2023: sumE=sumY,True
+07_interval_mi_008/収縮期血圧: numerator denominator and rate,True
+07_interval_mi_008/収縮期血圧: E and logE,True
+07_interval_mi_008/収縮期血圧/2018: sumE=sumY,True
+07_interval_mi_008/収縮期血圧/2019: sumE=sumY,True
+07_interval_mi_008/収縮期血圧/2020: sumE=sumY,True
+07_interval_mi_008/収縮期血圧/2021: sumE=sumY,True
+07_interval_mi_008/収縮期血圧/2022: sumE=sumY,True
+07_interval_mi_008/収縮期血圧/2023: sumE=sumY,True
+07_interval_mi_008/尿蛋白: numerator denominator and rate,True
+07_interval_mi_008/尿蛋白: E and logE,True
+07_interval_mi_008/尿蛋白/2018: sumE=sumY,True
+07_interval_mi_008/尿蛋白/2019: sumE=sumY,True
+07_interval_mi_008/尿蛋白/2020: sumE=sumY,True
+07_interval_mi_008/尿蛋白/2021: sumE=sumY,True
+07_interval_mi_008/尿蛋白/2022: sumE=sumY,True
+07_interval_mi_008/尿蛋白/2023: sumE=sumY,True
+07_interval_mi_008/ヘモグロビン: numerator denominator and rate,True
+07_interval_mi_008/ヘモグロビン: E and logE,True
+07_interval_mi_008/ヘモグロビン/2018: sumE=sumY,True
+07_interval_mi_008/ヘモグロビン/2019: sumE=sumY,True
+07_interval_mi_008/ヘモグロビン/2020: sumE=sumY,True
+07_interval_mi_008/ヘモグロビン/2021: sumE=sumY,True
+07_interval_mi_008/ヘモグロビン/2022: sumE=sumY,True
+07_interval_mi_008/ヘモグロビン/2023: sumE=sumY,True
+07_interval_mi_008/HbA1c: numerator denominator and rate,True
+07_interval_mi_008/HbA1c: E and logE,True
+07_interval_mi_008/HbA1c/2018: sumE=sumY,True
+07_interval_mi_008/HbA1c/2019: sumE=sumY,True
+07_interval_mi_008/HbA1c/2020: sumE=sumY,True
+07_interval_mi_008/HbA1c/2021: sumE=sumY,True
+07_interval_mi_008/HbA1c/2022: sumE=sumY,True
+07_interval_mi_008/HbA1c/2023: sumE=sumY,True
+07_interval_mi_008: saved shape and all data roundtrip,True
+07_interval_mi_009: source panel SHA256,True
+07_interval_mi_009: 2010 rows x 111 columns,True
+07_interval_mi_009: all finite numeric,True
+07_interval_mi_009/eGFR: numerator denominator and rate,True
+07_interval_mi_009/eGFR: E and logE,True
+07_interval_mi_009/eGFR/2018: sumE=sumY,True
+07_interval_mi_009/eGFR/2019: sumE=sumY,True
+07_interval_mi_009/eGFR/2020: sumE=sumY,True
+07_interval_mi_009/eGFR/2021: sumE=sumY,True
+07_interval_mi_009/eGFR/2022: sumE=sumY,True
+07_interval_mi_009/eGFR/2023: sumE=sumY,True
+07_interval_mi_009/BMI: numerator denominator and rate,True
+07_interval_mi_009/BMI: E and logE,True
+07_interval_mi_009/BMI/2018: sumE=sumY,True
+07_interval_mi_009/BMI/2019: sumE=sumY,True
+07_interval_mi_009/BMI/2020: sumE=sumY,True
+07_interval_mi_009/BMI/2021: sumE=sumY,True
+07_interval_mi_009/BMI/2022: sumE=sumY,True
+07_interval_mi_009/BMI/2023: sumE=sumY,True
+07_interval_mi_009/収縮期血圧: numerator denominator and rate,True
+07_interval_mi_009/収縮期血圧: E and logE,True
+07_interval_mi_009/収縮期血圧/2018: sumE=sumY,True
+07_interval_mi_009/収縮期血圧/2019: sumE=sumY,True
+07_interval_mi_009/収縮期血圧/2020: sumE=sumY,True
+07_interval_mi_009/収縮期血圧/2021: sumE=sumY,True
+07_interval_mi_009/収縮期血圧/2022: sumE=sumY,True
+07_interval_mi_009/収縮期血圧/2023: sumE=sumY,True
+07_interval_mi_009/尿蛋白: numerator denominator and rate,True
+07_interval_mi_009/尿蛋白: E and logE,True
+07_interval_mi_009/尿蛋白/2018: sumE=sumY,True
+07_interval_mi_009/尿蛋白/2019: sumE=sumY,True
+07_interval_mi_009/尿蛋白/2020: sumE=sumY,True
+07_interval_mi_009/尿蛋白/2021: sumE=sumY,True
+07_interval_mi_009/尿蛋白/2022: sumE=sumY,True
+07_interval_mi_009/尿蛋白/2023: sumE=sumY,True
+07_interval_mi_009/ヘモグロビン: numerator denominator and rate,True
+07_interval_mi_009/ヘモグロビン: E and logE,True
+07_interval_mi_009/ヘモグロビン/2018: sumE=sumY,True
+07_interval_mi_009/ヘモグロビン/2019: sumE=sumY,True
+07_interval_mi_009/ヘモグロビン/2020: sumE=sumY,True
+07_interval_mi_009/ヘモグロビン/2021: sumE=sumY,True
+07_interval_mi_009/ヘモグロビン/2022: sumE=sumY,True
+07_interval_mi_009/ヘモグロビン/2023: sumE=sumY,True
+07_interval_mi_009/HbA1c: numerator denominator and rate,True
+07_interval_mi_009/HbA1c: E and logE,True
+07_interval_mi_009/HbA1c/2018: sumE=sumY,True
+07_interval_mi_009/HbA1c/2019: sumE=sumY,True
+07_interval_mi_009/HbA1c/2020: sumE=sumY,True
+07_interval_mi_009/HbA1c/2021: sumE=sumY,True
+07_interval_mi_009/HbA1c/2022: sumE=sumY,True
+07_interval_mi_009/HbA1c/2023: sumE=sumY,True
+07_interval_mi_009: saved shape and all data roundtrip,True
+07_interval_mi_010: source panel SHA256,True
+07_interval_mi_010: 2010 rows x 111 columns,True
+07_interval_mi_010: all finite numeric,True
+07_interval_mi_010/eGFR: numerator denominator and rate,True
+07_interval_mi_010/eGFR: E and logE,True
+07_interval_mi_010/eGFR/2018: sumE=sumY,True
+07_interval_mi_010/eGFR/2019: sumE=sumY,True
+07_interval_mi_010/eGFR/2020: sumE=sumY,True
+07_interval_mi_010/eGFR/2021: sumE=sumY,True
+07_interval_mi_010/eGFR/2022: sumE=sumY,True
+07_interval_mi_010/eGFR/2023: sumE=sumY,True
+07_interval_mi_010/BMI: numerator denominator and rate,True
+07_interval_mi_010/BMI: E and logE,True
+07_interval_mi_010/BMI/2018: sumE=sumY,True
+07_interval_mi_010/BMI/2019: sumE=sumY,True
+07_interval_mi_010/BMI/2020: sumE=sumY,True
+07_interval_mi_010/BMI/2021: sumE=sumY,True
+07_interval_mi_010/BMI/2022: sumE=sumY,True
+07_interval_mi_010/BMI/2023: sumE=sumY,True
+07_interval_mi_010/収縮期血圧: numerator denominator and rate,True
+07_interval_mi_010/収縮期血圧: E and logE,True
+07_interval_mi_010/収縮期血圧/2018: sumE=sumY,True
+07_interval_mi_010/収縮期血圧/2019: sumE=sumY,True
+07_interval_mi_010/収縮期血圧/2020: sumE=sumY,True
+07_interval_mi_010/収縮期血圧/2021: sumE=sumY,True
+07_interval_mi_010/収縮期血圧/2022: sumE=sumY,True
+07_interval_mi_010/収縮期血圧/2023: sumE=sumY,True
+07_interval_mi_010/尿蛋白: numerator denominator and rate,True
+07_interval_mi_010/尿蛋白: E and logE,True
+07_interval_mi_010/尿蛋白/2018: sumE=sumY,True
+07_interval_mi_010/尿蛋白/2019: sumE=sumY,True
+07_interval_mi_010/尿蛋白/2020: sumE=sumY,True
+07_interval_mi_010/尿蛋白/2021: sumE=sumY,True
+07_interval_mi_010/尿蛋白/2022: sumE=sumY,True
+07_interval_mi_010/尿蛋白/2023: sumE=sumY,True
+07_interval_mi_010/ヘモグロビン: numerator denominator and rate,True
+07_interval_mi_010/ヘモグロビン: E and logE,True
+07_interval_mi_010/ヘモグロビン/2018: sumE=sumY,True
+07_interval_mi_010/ヘモグロビン/2019: sumE=sumY,True
+07_interval_mi_010/ヘモグロビン/2020: sumE=sumY,True
+07_interval_mi_010/ヘモグロビン/2021: sumE=sumY,True
+07_interval_mi_010/ヘモグロビン/2022: sumE=sumY,True
+07_interval_mi_010/ヘモグロビン/2023: sumE=sumY,True
+07_interval_mi_010/HbA1c: numerator denominator and rate,True
+07_interval_mi_010/HbA1c: E and logE,True
+07_interval_mi_010/HbA1c/2018: sumE=sumY,True
+07_interval_mi_010/HbA1c/2019: sumE=sumY,True
+07_interval_mi_010/HbA1c/2020: sumE=sumY,True
+07_interval_mi_010/HbA1c/2021: sumE=sumY,True
+07_interval_mi_010/HbA1c/2022: sumE=sumY,True
+07_interval_mi_010/HbA1c/2023: sumE=sumY,True
+07_interval_mi_010: saved shape and all data roundtrip,True
+07_interval_mi_011: source panel SHA256,True
+07_interval_mi_011: 2010 rows x 111 columns,True
+07_interval_mi_011: all finite numeric,True
+07_interval_mi_011/eGFR: numerator denominator and rate,True
+07_interval_mi_011/eGFR: E and logE,True
+07_interval_mi_011/eGFR/2018: sumE=sumY,True
+07_interval_mi_011/eGFR/2019: sumE=sumY,True
+07_interval_mi_011/eGFR/2020: sumE=sumY,True
+07_interval_mi_011/eGFR/2021: sumE=sumY,True
+07_interval_mi_011/eGFR/2022: sumE=sumY,True
+07_interval_mi_011/eGFR/2023: sumE=sumY,True
+07_interval_mi_011/BMI: numerator denominator and rate,True
+07_interval_mi_011/BMI: E and logE,True
+07_interval_mi_011/BMI/2018: sumE=sumY,True
+07_interval_mi_011/BMI/2019: sumE=sumY,True
+07_interval_mi_011/BMI/2020: sumE=sumY,True
+07_interval_mi_011/BMI/2021: sumE=sumY,True
+07_interval_mi_011/BMI/2022: sumE=sumY,True
+07_interval_mi_011/BMI/2023: sumE=sumY,True
+07_interval_mi_011/収縮期血圧: numerator denominator and rate,True
+07_interval_mi_011/収縮期血圧: E and logE,True
+07_interval_mi_011/収縮期血圧/2018: sumE=sumY,True
+07_interval_mi_011/収縮期血圧/2019: sumE=sumY,True
+07_interval_mi_011/収縮期血圧/2020: sumE=sumY,True
+07_interval_mi_011/収縮期血圧/2021: sumE=sumY,True
+07_interval_mi_011/収縮期血圧/2022: sumE=sumY,True
+07_interval_mi_011/収縮期血圧/2023: sumE=sumY,True
+07_interval_mi_011/尿蛋白: numerator denominator and rate,True
+07_interval_mi_011/尿蛋白: E and logE,True
+07_interval_mi_011/尿蛋白/2018: sumE=sumY,True
+07_interval_mi_011/尿蛋白/2019: sumE=sumY,True
+07_interval_mi_011/尿蛋白/2020: sumE=sumY,True
+07_interval_mi_011/尿蛋白/2021: sumE=sumY,True
+07_interval_mi_011/尿蛋白/2022: sumE=sumY,True
+07_interval_mi_011/尿蛋白/2023: sumE=sumY,True
+07_interval_mi_011/ヘモグロビン: numerator denominator and rate,True
+07_interval_mi_011/ヘモグロビン: E and logE,True
+07_interval_mi_011/ヘモグロビン/2018: sumE=sumY,True
+07_interval_mi_011/ヘモグロビン/2019: sumE=sumY,True
+07_interval_mi_011/ヘモグロビン/2020: sumE=sumY,True
+07_interval_mi_011/ヘモグロビン/2021: sumE=sumY,True
+07_interval_mi_011/ヘモグロビン/2022: sumE=sumY,True
+07_interval_mi_011/ヘモグロビン/2023: sumE=sumY,True
+07_interval_mi_011/HbA1c: numerator denominator and rate,True
+07_interval_mi_011/HbA1c: E and logE,True
+07_interval_mi_011/HbA1c/2018: sumE=sumY,True
+07_interval_mi_011/HbA1c/2019: sumE=sumY,True
+07_interval_mi_011/HbA1c/2020: sumE=sumY,True
+07_interval_mi_011/HbA1c/2021: sumE=sumY,True
+07_interval_mi_011/HbA1c/2022: sumE=sumY,True
+07_interval_mi_011/HbA1c/2023: sumE=sumY,True
+07_interval_mi_011: saved shape and all data roundtrip,True
+07_interval_mi_012: source panel SHA256,True
+07_interval_mi_012: 2010 rows x 111 columns,True
+07_interval_mi_012: all finite numeric,True
+07_interval_mi_012/eGFR: numerator denominator and rate,True
+07_interval_mi_012/eGFR: E and logE,True
+07_interval_mi_012/eGFR/2018: sumE=sumY,True
+07_interval_mi_012/eGFR/2019: sumE=sumY,True
+07_interval_mi_012/eGFR/2020: sumE=sumY,True
+07_interval_mi_012/eGFR/2021: sumE=sumY,True
+07_interval_mi_012/eGFR/2022: sumE=sumY,True
+07_interval_mi_012/eGFR/2023: sumE=sumY,True
+07_interval_mi_012/BMI: numerator denominator and rate,True
+07_interval_mi_012/BMI: E and logE,True
+07_interval_mi_012/BMI/2018: sumE=sumY,True
+07_interval_mi_012/BMI/2019: sumE=sumY,True
+07_interval_mi_012/BMI/2020: sumE=sumY,True
+07_interval_mi_012/BMI/2021: sumE=sumY,True
+07_interval_mi_012/BMI/2022: sumE=sumY,True
+07_interval_mi_012/BMI/2023: sumE=sumY,True
+07_interval_mi_012/収縮期血圧: numerator denominator and rate,True
+07_interval_mi_012/収縮期血圧: E and logE,True
+07_interval_mi_012/収縮期血圧/2018: sumE=sumY,True
+07_interval_mi_012/収縮期血圧/2019: sumE=sumY,True
+07_interval_mi_012/収縮期血圧/2020: sumE=sumY,True
+07_interval_mi_012/収縮期血圧/2021: sumE=sumY,True
+07_interval_mi_012/収縮期血圧/2022: sumE=sumY,True
+07_interval_mi_012/収縮期血圧/2023: sumE=sumY,True
+07_interval_mi_012/尿蛋白: numerator denominator and rate,True
+07_interval_mi_012/尿蛋白: E and logE,True
+07_interval_mi_012/尿蛋白/2018: sumE=sumY,True
+07_interval_mi_012/尿蛋白/2019: sumE=sumY,True
+07_interval_mi_012/尿蛋白/2020: sumE=sumY,True
+07_interval_mi_012/尿蛋白/2021: sumE=sumY,True
+07_interval_mi_012/尿蛋白/2022: sumE=sumY,True
+07_interval_mi_012/尿蛋白/2023: sumE=sumY,True
+07_interval_mi_012/ヘモグロビン: numerator denominator and rate,True
+07_interval_mi_012/ヘモグロビン: E and logE,True
+07_interval_mi_012/ヘモグロビン/2018: sumE=sumY,True
+07_interval_mi_012/ヘモグロビン/2019: sumE=sumY,True
+07_interval_mi_012/ヘモグロビン/2020: sumE=sumY,True
+07_interval_mi_012/ヘモグロビン/2021: sumE=sumY,True
+07_interval_mi_012/ヘモグロビン/2022: sumE=sumY,True
+07_interval_mi_012/ヘモグロビン/2023: sumE=sumY,True
+07_interval_mi_012/HbA1c: numerator denominator and rate,True
+07_interval_mi_012/HbA1c: E and logE,True
+07_interval_mi_012/HbA1c/2018: sumE=sumY,True
+07_interval_mi_012/HbA1c/2019: sumE=sumY,True
+07_interval_mi_012/HbA1c/2020: sumE=sumY,True
+07_interval_mi_012/HbA1c/2021: sumE=sumY,True
+07_interval_mi_012/HbA1c/2022: sumE=sumY,True
+07_interval_mi_012/HbA1c/2023: sumE=sumY,True
+07_interval_mi_012: saved shape and all data roundtrip,True
+07_interval_mi_013: source panel SHA256,True
+07_interval_mi_013: 2010 rows x 111 columns,True
+07_interval_mi_013: all finite numeric,True
+07_interval_mi_013/eGFR: numerator denominator and rate,True
+07_interval_mi_013/eGFR: E and logE,True
+07_interval_mi_013/eGFR/2018: sumE=sumY,True
+07_interval_mi_013/eGFR/2019: sumE=sumY,True
+07_interval_mi_013/eGFR/2020: sumE=sumY,True
+07_interval_mi_013/eGFR/2021: sumE=sumY,True
+07_interval_mi_013/eGFR/2022: sumE=sumY,True
+07_interval_mi_013/eGFR/2023: sumE=sumY,True
+07_interval_mi_013/BMI: numerator denominator and rate,True
+07_interval_mi_013/BMI: E and logE,True
+07_interval_mi_013/BMI/2018: sumE=sumY,True
+07_interval_mi_013/BMI/2019: sumE=sumY,True
+07_interval_mi_013/BMI/2020: sumE=sumY,True
+07_interval_mi_013/BMI/2021: sumE=sumY,True
+07_interval_mi_013/BMI/2022: sumE=sumY,True
+07_interval_mi_013/BMI/2023: sumE=sumY,True
+07_interval_mi_013/収縮期血圧: numerator denominator and rate,True
+07_interval_mi_013/収縮期血圧: E and logE,True
+07_interval_mi_013/収縮期血圧/2018: sumE=sumY,True
+07_interval_mi_013/収縮期血圧/2019: sumE=sumY,True
+07_interval_mi_013/収縮期血圧/2020: sumE=sumY,True
+07_interval_mi_013/収縮期血圧/2021: sumE=sumY,True
+07_interval_mi_013/収縮期血圧/2022: sumE=sumY,True
+07_interval_mi_013/収縮期血圧/2023: sumE=sumY,True
+07_interval_mi_013/尿蛋白: numerator denominator and rate,True
+07_interval_mi_013/尿蛋白: E and logE,True
+07_interval_mi_013/尿蛋白/2018: sumE=sumY,True
+07_interval_mi_013/尿蛋白/2019: sumE=sumY,True
+07_interval_mi_013/尿蛋白/2020: sumE=sumY,True
+07_interval_mi_013/尿蛋白/2021: sumE=sumY,True
+07_interval_mi_013/尿蛋白/2022: sumE=sumY,True
+07_interval_mi_013/尿蛋白/2023: sumE=sumY,True
+07_interval_mi_013/ヘモグロビン: numerator denominator and rate,True
+07_interval_mi_013/ヘモグロビン: E and logE,True
+07_interval_mi_013/ヘモグロビン/2018: sumE=sumY,True
+07_interval_mi_013/ヘモグロビン/2019: sumE=sumY,True
+07_interval_mi_013/ヘモグロビン/2020: sumE=sumY,True
+07_interval_mi_013/ヘモグロビン/2021: sumE=sumY,True
+07_interval_mi_013/ヘモグロビン/2022: sumE=sumY,True
+07_interval_mi_013/ヘモグロビン/2023: sumE=sumY,True
+07_interval_mi_013/HbA1c: numerator denominator and rate,True
+07_interval_mi_013/HbA1c: E and logE,True
+07_interval_mi_013/HbA1c/2018: sumE=sumY,True
+07_interval_mi_013/HbA1c/2019: sumE=sumY,True
+07_interval_mi_013/HbA1c/2020: sumE=sumY,True
+07_interval_mi_013/HbA1c/2021: sumE=sumY,True
+07_interval_mi_013/HbA1c/2022: sumE=sumY,True
+07_interval_mi_013/HbA1c/2023: sumE=sumY,True
+07_interval_mi_013: saved shape and all data roundtrip,True
+07_interval_mi_014: source panel SHA256,True
+07_interval_mi_014: 2010 rows x 111 columns,True
+07_interval_mi_014: all finite numeric,True
+07_interval_mi_014/eGFR: numerator denominator and rate,True
+07_interval_mi_014/eGFR: E and logE,True
+07_interval_mi_014/eGFR/2018: sumE=sumY,True
+07_interval_mi_014/eGFR/2019: sumE=sumY,True
+07_interval_mi_014/eGFR/2020: sumE=sumY,True
+07_interval_mi_014/eGFR/2021: sumE=sumY,True
+07_interval_mi_014/eGFR/2022: sumE=sumY,True
+07_interval_mi_014/eGFR/2023: sumE=sumY,True
+07_interval_mi_014/BMI: numerator denominator and rate,True
+07_interval_mi_014/BMI: E and logE,True
+07_interval_mi_014/BMI/2018: sumE=sumY,True
+07_interval_mi_014/BMI/2019: sumE=sumY,True
+07_interval_mi_014/BMI/2020: sumE=sumY,True
+07_interval_mi_014/BMI/2021: sumE=sumY,True
+07_interval_mi_014/BMI/2022: sumE=sumY,True
+07_interval_mi_014/BMI/2023: sumE=sumY,True
+07_interval_mi_014/収縮期血圧: numerator denominator and rate,True
+07_interval_mi_014/収縮期血圧: E and logE,True
+07_interval_mi_014/収縮期血圧/2018: sumE=sumY,True
+07_interval_mi_014/収縮期血圧/2019: sumE=sumY,True
+07_interval_mi_014/収縮期血圧/2020: sumE=sumY,True
+07_interval_mi_014/収縮期血圧/2021: sumE=sumY,True
+07_interval_mi_014/収縮期血圧/2022: sumE=sumY,True
+07_interval_mi_014/収縮期血圧/2023: sumE=sumY,True
+07_interval_mi_014/尿蛋白: numerator denominator and rate,True
+07_interval_mi_014/尿蛋白: E and logE,True
+07_interval_mi_014/尿蛋白/2018: sumE=sumY,True
+07_interval_mi_014/尿蛋白/2019: sumE=sumY,True
+07_interval_mi_014/尿蛋白/2020: sumE=sumY,True
+07_interval_mi_014/尿蛋白/2021: sumE=sumY,True
+07_interval_mi_014/尿蛋白/2022: sumE=sumY,True
+07_interval_mi_014/尿蛋白/2023: sumE=sumY,True
+07_interval_mi_014/ヘモグロビン: numerator denominator and rate,True
+07_interval_mi_014/ヘモグロビン: E and logE,True
+07_interval_mi_014/ヘモグロビン/2018: sumE=sumY,True
+07_interval_mi_014/ヘモグロビン/2019: sumE=sumY,True
+07_interval_mi_014/ヘモグロビン/2020: sumE=sumY,True
+07_interval_mi_014/ヘモグロビン/2021: sumE=sumY,True
+07_interval_mi_014/ヘモグロビン/2022: sumE=sumY,True
+07_interval_mi_014/ヘモグロビン/2023: sumE=sumY,True
+07_interval_mi_014/HbA1c: numerator denominator and rate,True
+07_interval_mi_014/HbA1c: E and logE,True
+07_interval_mi_014/HbA1c/2018: sumE=sumY,True
+07_interval_mi_014/HbA1c/2019: sumE=sumY,True
+07_interval_mi_014/HbA1c/2020: sumE=sumY,True
+07_interval_mi_014/HbA1c/2021: sumE=sumY,True
+07_interval_mi_014/HbA1c/2022: sumE=sumY,True
+07_interval_mi_014/HbA1c/2023: sumE=sumY,True
+07_interval_mi_014: saved shape and all data roundtrip,True
+07_interval_mi_015: source panel SHA256,True
+07_interval_mi_015: 2010 rows x 111 columns,True
+07_interval_mi_015: all finite numeric,True
+07_interval_mi_015/eGFR: numerator denominator and rate,True
+07_interval_mi_015/eGFR: E and logE,True
+07_interval_mi_015/eGFR/2018: sumE=sumY,True
+07_interval_mi_015/eGFR/2019: sumE=sumY,True
+07_interval_mi_015/eGFR/2020: sumE=sumY,True
+07_interval_mi_015/eGFR/2021: sumE=sumY,True
+07_interval_mi_015/eGFR/2022: sumE=sumY,True
+07_interval_mi_015/eGFR/2023: sumE=sumY,True
+07_interval_mi_015/BMI: numerator denominator and rate,True
+07_interval_mi_015/BMI: E and logE,True
+07_interval_mi_015/BMI/2018: sumE=sumY,True
+07_interval_mi_015/BMI/2019: sumE=sumY,True
+07_interval_mi_015/BMI/2020: sumE=sumY,True
+07_interval_mi_015/BMI/2021: sumE=sumY,True
+07_interval_mi_015/BMI/2022: sumE=sumY,True
+07_interval_mi_015/BMI/2023: sumE=sumY,True
+07_interval_mi_015/収縮期血圧: numerator denominator and rate,True
+07_interval_mi_015/収縮期血圧: E and logE,True
+07_interval_mi_015/収縮期血圧/2018: sumE=sumY,True
+07_interval_mi_015/収縮期血圧/2019: sumE=sumY,True
+07_interval_mi_015/収縮期血圧/2020: sumE=sumY,True
+07_interval_mi_015/収縮期血圧/2021: sumE=sumY,True
+07_interval_mi_015/収縮期血圧/2022: sumE=sumY,True
+07_interval_mi_015/収縮期血圧/2023: sumE=sumY,True
+07_interval_mi_015/尿蛋白: numerator denominator and rate,True
+07_interval_mi_015/尿蛋白: E and logE,True
+07_interval_mi_015/尿蛋白/2018: sumE=sumY,True
+07_interval_mi_015/尿蛋白/2019: sumE=sumY,True
+07_interval_mi_015/尿蛋白/2020: sumE=sumY,True
+07_interval_mi_015/尿蛋白/2021: sumE=sumY,True
+07_interval_mi_015/尿蛋白/2022: sumE=sumY,True
+07_interval_mi_015/尿蛋白/2023: sumE=sumY,True
+07_interval_mi_015/ヘモグロビン: numerator denominator and rate,True
+07_interval_mi_015/ヘモグロビン: E and logE,True
+07_interval_mi_015/ヘモグロビン/2018: sumE=sumY,True
+07_interval_mi_015/ヘモグロビン/2019: sumE=sumY,True
+07_interval_mi_015/ヘモグロビン/2020: sumE=sumY,True
+07_interval_mi_015/ヘモグロビン/2021: sumE=sumY,True
+07_interval_mi_015/ヘモグロビン/2022: sumE=sumY,True
+07_interval_mi_015/ヘモグロビン/2023: sumE=sumY,True
+07_interval_mi_015/HbA1c: numerator denominator and rate,True
+07_interval_mi_015/HbA1c: E and logE,True
+07_interval_mi_015/HbA1c/2018: sumE=sumY,True
+07_interval_mi_015/HbA1c/2019: sumE=sumY,True
+07_interval_mi_015/HbA1c/2020: sumE=sumY,True
+07_interval_mi_015/HbA1c/2021: sumE=sumY,True
+07_interval_mi_015/HbA1c/2022: sumE=sumY,True
+07_interval_mi_015/HbA1c/2023: sumE=sumY,True
+07_interval_mi_015: saved shape and all data roundtrip,True
+07_interval_mi_016: source panel SHA256,True
+07_interval_mi_016: 2010 rows x 111 columns,True
+07_interval_mi_016: all finite numeric,True
+07_interval_mi_016/eGFR: numerator denominator and rate,True
+07_interval_mi_016/eGFR: E and logE,True
+07_interval_mi_016/eGFR/2018: sumE=sumY,True
+07_interval_mi_016/eGFR/2019: sumE=sumY,True
+07_interval_mi_016/eGFR/2020: sumE=sumY,True
+07_interval_mi_016/eGFR/2021: sumE=sumY,True
+07_interval_mi_016/eGFR/2022: sumE=sumY,True
+07_interval_mi_016/eGFR/2023: sumE=sumY,True
+07_interval_mi_016/BMI: numerator denominator and rate,True
+07_interval_mi_016/BMI: E and logE,True
+07_interval_mi_016/BMI/2018: sumE=sumY,True
+07_interval_mi_016/BMI/2019: sumE=sumY,True
+07_interval_mi_016/BMI/2020: sumE=sumY,True
+07_interval_mi_016/BMI/2021: sumE=sumY,True
+07_interval_mi_016/BMI/2022: sumE=sumY,True
+07_interval_mi_016/BMI/2023: sumE=sumY,True
+07_interval_mi_016/収縮期血圧: numerator denominator and rate,True
+07_interval_mi_016/収縮期血圧: E and logE,True
+07_interval_mi_016/収縮期血圧/2018: sumE=sumY,True
+07_interval_mi_016/収縮期血圧/2019: sumE=sumY,True
+07_interval_mi_016/収縮期血圧/2020: sumE=sumY,True
+07_interval_mi_016/収縮期血圧/2021: sumE=sumY,True
+07_interval_mi_016/収縮期血圧/2022: sumE=sumY,True
+07_interval_mi_016/収縮期血圧/2023: sumE=sumY,True
+07_interval_mi_016/尿蛋白: numerator denominator and rate,True
+07_interval_mi_016/尿蛋白: E and logE,True
+07_interval_mi_016/尿蛋白/2018: sumE=sumY,True
+07_interval_mi_016/尿蛋白/2019: sumE=sumY,True
+07_interval_mi_016/尿蛋白/2020: sumE=sumY,True
+07_interval_mi_016/尿蛋白/2021: sumE=sumY,True
+07_interval_mi_016/尿蛋白/2022: sumE=sumY,True
+07_interval_mi_016/尿蛋白/2023: sumE=sumY,True
+07_interval_mi_016/ヘモグロビン: numerator denominator and rate,True
+07_interval_mi_016/ヘモグロビン: E and logE,True
+07_interval_mi_016/ヘモグロビン/2018: sumE=sumY,True
+07_interval_mi_016/ヘモグロビン/2019: sumE=sumY,True
+07_interval_mi_016/ヘモグロビン/2020: sumE=sumY,True
+07_interval_mi_016/ヘモグロビン/2021: sumE=sumY,True
+07_interval_mi_016/ヘモグロビン/2022: sumE=sumY,True
+07_interval_mi_016/ヘモグロビン/2023: sumE=sumY,True
+07_interval_mi_016/HbA1c: numerator denominator and rate,True
+07_interval_mi_016/HbA1c: E and logE,True
+07_interval_mi_016/HbA1c/2018: sumE=sumY,True
+07_interval_mi_016/HbA1c/2019: sumE=sumY,True
+07_interval_mi_016/HbA1c/2020: sumE=sumY,True
+07_interval_mi_016/HbA1c/2021: sumE=sumY,True
+07_interval_mi_016/HbA1c/2022: sumE=sumY,True
+07_interval_mi_016/HbA1c/2023: sumE=sumY,True
+07_interval_mi_016: saved shape and all data roundtrip,True
+07_interval_mi_017: source panel SHA256,True
+07_interval_mi_017: 2010 rows x 111 columns,True
+07_interval_mi_017: all finite numeric,True
+07_interval_mi_017/eGFR: numerator denominator and rate,True
+07_interval_mi_017/eGFR: E and logE,True
+07_interval_mi_017/eGFR/2018: sumE=sumY,True
+07_interval_mi_017/eGFR/2019: sumE=sumY,True
+07_interval_mi_017/eGFR/2020: sumE=sumY,True
+07_interval_mi_017/eGFR/2021: sumE=sumY,True
+07_interval_mi_017/eGFR/2022: sumE=sumY,True
+07_interval_mi_017/eGFR/2023: sumE=sumY,True
+07_interval_mi_017/BMI: numerator denominator and rate,True
+07_interval_mi_017/BMI: E and logE,True
+07_interval_mi_017/BMI/2018: sumE=sumY,True
+07_interval_mi_017/BMI/2019: sumE=sumY,True
+07_interval_mi_017/BMI/2020: sumE=sumY,True
+07_interval_mi_017/BMI/2021: sumE=sumY,True
+07_interval_mi_017/BMI/2022: sumE=sumY,True
+07_interval_mi_017/BMI/2023: sumE=sumY,True
+07_interval_mi_017/収縮期血圧: numerator denominator and rate,True
+07_interval_mi_017/収縮期血圧: E and logE,True
+07_interval_mi_017/収縮期血圧/2018: sumE=sumY,True
+07_interval_mi_017/収縮期血圧/2019: sumE=sumY,True
+07_interval_mi_017/収縮期血圧/2020: sumE=sumY,True
+07_interval_mi_017/収縮期血圧/2021: sumE=sumY,True
+07_interval_mi_017/収縮期血圧/2022: sumE=sumY,True
+07_interval_mi_017/収縮期血圧/2023: sumE=sumY,True
+07_interval_mi_017/尿蛋白: numerator denominator and rate,True
+07_interval_mi_017/尿蛋白: E and logE,True
+07_interval_mi_017/尿蛋白/2018: sumE=sumY,True
+07_interval_mi_017/尿蛋白/2019: sumE=sumY,True
+07_interval_mi_017/尿蛋白/2020: sumE=sumY,True
+07_interval_mi_017/尿蛋白/2021: sumE=sumY,True
+07_interval_mi_017/尿蛋白/2022: sumE=sumY,True
+07_interval_mi_017/尿蛋白/2023: sumE=sumY,True
+07_interval_mi_017/ヘモグロビン: numerator denominator and rate,True
+07_interval_mi_017/ヘモグロビン: E and logE,True
+07_interval_mi_017/ヘモグロビン/2018: sumE=sumY,True
+07_interval_mi_017/ヘモグロビン/2019: sumE=sumY,True
+07_interval_mi_017/ヘモグロビン/2020: sumE=sumY,True
+07_interval_mi_017/ヘモグロビン/2021: sumE=sumY,True
+07_interval_mi_017/ヘモグロビン/2022: sumE=sumY,True
+07_interval_mi_017/ヘモグロビン/2023: sumE=sumY,True
+07_interval_mi_017/HbA1c: numerator denominator and rate,True
+07_interval_mi_017/HbA1c: E and logE,True
+07_interval_mi_017/HbA1c/2018: sumE=sumY,True
+07_interval_mi_017/HbA1c/2019: sumE=sumY,True
+07_interval_mi_017/HbA1c/2020: sumE=sumY,True
+07_interval_mi_017/HbA1c/2021: sumE=sumY,True
+07_interval_mi_017/HbA1c/2022: sumE=sumY,True
+07_interval_mi_017/HbA1c/2023: sumE=sumY,True
+07_interval_mi_017: saved shape and all data roundtrip,True
+07_interval_mi_018: source panel SHA256,True
+07_interval_mi_018: 2010 rows x 111 columns,True
+07_interval_mi_018: all finite numeric,True
+07_interval_mi_018/eGFR: numerator denominator and rate,True
+07_interval_mi_018/eGFR: E and logE,True
+07_interval_mi_018/eGFR/2018: sumE=sumY,True
+07_interval_mi_018/eGFR/2019: sumE=sumY,True
+07_interval_mi_018/eGFR/2020: sumE=sumY,True
+07_interval_mi_018/eGFR/2021: sumE=sumY,True
+07_interval_mi_018/eGFR/2022: sumE=sumY,True
+07_interval_mi_018/eGFR/2023: sumE=sumY,True
+07_interval_mi_018/BMI: numerator denominator and rate,True
+07_interval_mi_018/BMI: E and logE,True
+07_interval_mi_018/BMI/2018: sumE=sumY,True
+07_interval_mi_018/BMI/2019: sumE=sumY,True
+07_interval_mi_018/BMI/2020: sumE=sumY,True
+07_interval_mi_018/BMI/2021: sumE=sumY,True
+07_interval_mi_018/BMI/2022: sumE=sumY,True
+07_interval_mi_018/BMI/2023: sumE=sumY,True
+07_interval_mi_018/収縮期血圧: numerator denominator and rate,True
+07_interval_mi_018/収縮期血圧: E and logE,True
+07_interval_mi_018/収縮期血圧/2018: sumE=sumY,True
+07_interval_mi_018/収縮期血圧/2019: sumE=sumY,True
+07_interval_mi_018/収縮期血圧/2020: sumE=sumY,True
+07_interval_mi_018/収縮期血圧/2021: sumE=sumY,True
+07_interval_mi_018/収縮期血圧/2022: sumE=sumY,True
+07_interval_mi_018/収縮期血圧/2023: sumE=sumY,True
+07_interval_mi_018/尿蛋白: numerator denominator and rate,True
+07_interval_mi_018/尿蛋白: E and logE,True
+07_interval_mi_018/尿蛋白/2018: sumE=sumY,True
+07_interval_mi_018/尿蛋白/2019: sumE=sumY,True
+07_interval_mi_018/尿蛋白/2020: sumE=sumY,True
+07_interval_mi_018/尿蛋白/2021: sumE=sumY,True
+07_interval_mi_018/尿蛋白/2022: sumE=sumY,True
+07_interval_mi_018/尿蛋白/2023: sumE=sumY,True
+07_interval_mi_018/ヘモグロビン: numerator denominator and rate,True
+07_interval_mi_018/ヘモグロビン: E and logE,True
+07_interval_mi_018/ヘモグロビン/2018: sumE=sumY,True
+07_interval_mi_018/ヘモグロビン/2019: sumE=sumY,True
+07_interval_mi_018/ヘモグロビン/2020: sumE=sumY,True
+07_interval_mi_018/ヘモグロビン/2021: sumE=sumY,True
+07_interval_mi_018/ヘモグロビン/2022: sumE=sumY,True
+07_interval_mi_018/ヘモグロビン/2023: sumE=sumY,True
+07_interval_mi_018/HbA1c: numerator denominator and rate,True
+07_interval_mi_018/HbA1c: E and logE,True
+07_interval_mi_018/HbA1c/2018: sumE=sumY,True
+07_interval_mi_018/HbA1c/2019: sumE=sumY,True
+07_interval_mi_018/HbA1c/2020: sumE=sumY,True
+07_interval_mi_018/HbA1c/2021: sumE=sumY,True
+07_interval_mi_018/HbA1c/2022: sumE=sumY,True
+07_interval_mi_018/HbA1c/2023: sumE=sumY,True
+07_interval_mi_018: saved shape and all data roundtrip,True
+07_interval_mi_019: source panel SHA256,True
+07_interval_mi_019: 2010 rows x 111 columns,True
+07_interval_mi_019: all finite numeric,True
+07_interval_mi_019/eGFR: numerator denominator and rate,True
+07_interval_mi_019/eGFR: E and logE,True
+07_interval_mi_019/eGFR/2018: sumE=sumY,True
+07_interval_mi_019/eGFR/2019: sumE=sumY,True
+07_interval_mi_019/eGFR/2020: sumE=sumY,True
+07_interval_mi_019/eGFR/2021: sumE=sumY,True
+07_interval_mi_019/eGFR/2022: sumE=sumY,True
+07_interval_mi_019/eGFR/2023: sumE=sumY,True
+07_interval_mi_019/BMI: numerator denominator and rate,True
+07_interval_mi_019/BMI: E and logE,True
+07_interval_mi_019/BMI/2018: sumE=sumY,True
+07_interval_mi_019/BMI/2019: sumE=sumY,True
+07_interval_mi_019/BMI/2020: sumE=sumY,True
+07_interval_mi_019/BMI/2021: sumE=sumY,True
+07_interval_mi_019/BMI/2022: sumE=sumY,True
+07_interval_mi_019/BMI/2023: sumE=sumY,True
+07_interval_mi_019/収縮期血圧: numerator denominator and rate,True
+07_interval_mi_019/収縮期血圧: E and logE,True
+07_interval_mi_019/収縮期血圧/2018: sumE=sumY,True
+07_interval_mi_019/収縮期血圧/2019: sumE=sumY,True
+07_interval_mi_019/収縮期血圧/2020: sumE=sumY,True
+07_interval_mi_019/収縮期血圧/2021: sumE=sumY,True
+07_interval_mi_019/収縮期血圧/2022: sumE=sumY,True
+07_interval_mi_019/収縮期血圧/2023: sumE=sumY,True
+07_interval_mi_019/尿蛋白: numerator denominator and rate,True
+07_interval_mi_019/尿蛋白: E and logE,True
+07_interval_mi_019/尿蛋白/2018: sumE=sumY,True
+07_interval_mi_019/尿蛋白/2019: sumE=sumY,True
+07_interval_mi_019/尿蛋白/2020: sumE=sumY,True
+07_interval_mi_019/尿蛋白/2021: sumE=sumY,True
+07_interval_mi_019/尿蛋白/2022: sumE=sumY,True
+07_interval_mi_019/尿蛋白/2023: sumE=sumY,True
+07_interval_mi_019/ヘモグロビン: numerator denominator and rate,True
+07_interval_mi_019/ヘモグロビン: E and logE,True
+07_interval_mi_019/ヘモグロビン/2018: sumE=sumY,True
+07_interval_mi_019/ヘモグロビン/2019: sumE=sumY,True
+07_interval_mi_019/ヘモグロビン/2020: sumE=sumY,True
+07_interval_mi_019/ヘモグロビン/2021: sumE=sumY,True
+07_interval_mi_019/ヘモグロビン/2022: sumE=sumY,True
+07_interval_mi_019/ヘモグロビン/2023: sumE=sumY,True
+07_interval_mi_019/HbA1c: numerator denominator and rate,True
+07_interval_mi_019/HbA1c: E and logE,True
+07_interval_mi_019/HbA1c/2018: sumE=sumY,True
+07_interval_mi_019/HbA1c/2019: sumE=sumY,True
+07_interval_mi_019/HbA1c/2020: sumE=sumY,True
+07_interval_mi_019/HbA1c/2021: sumE=sumY,True
+07_interval_mi_019/HbA1c/2022: sumE=sumY,True
+07_interval_mi_019/HbA1c/2023: sumE=sumY,True
+07_interval_mi_019: saved shape and all data roundtrip,True
+07_interval_mi_020: source panel SHA256,True
+07_interval_mi_020: 2010 rows x 111 columns,True
+07_interval_mi_020: all finite numeric,True
+07_interval_mi_020/eGFR: numerator denominator and rate,True
+07_interval_mi_020/eGFR: E and logE,True
+07_interval_mi_020/eGFR/2018: sumE=sumY,True
+07_interval_mi_020/eGFR/2019: sumE=sumY,True
+07_interval_mi_020/eGFR/2020: sumE=sumY,True
+07_interval_mi_020/eGFR/2021: sumE=sumY,True
+07_interval_mi_020/eGFR/2022: sumE=sumY,True
+07_interval_mi_020/eGFR/2023: sumE=sumY,True
+07_interval_mi_020/BMI: numerator denominator and rate,True
+07_interval_mi_020/BMI: E and logE,True
+07_interval_mi_020/BMI/2018: sumE=sumY,True
+07_interval_mi_020/BMI/2019: sumE=sumY,True
+07_interval_mi_020/BMI/2020: sumE=sumY,True
+07_interval_mi_020/BMI/2021: sumE=sumY,True
+07_interval_mi_020/BMI/2022: sumE=sumY,True
+07_interval_mi_020/BMI/2023: sumE=sumY,True
+07_interval_mi_020/収縮期血圧: numerator denominator and rate,True
+07_interval_mi_020/収縮期血圧: E and logE,True
+07_interval_mi_020/収縮期血圧/2018: sumE=sumY,True
+07_interval_mi_020/収縮期血圧/2019: sumE=sumY,True
+07_interval_mi_020/収縮期血圧/2020: sumE=sumY,True
+07_interval_mi_020/収縮期血圧/2021: sumE=sumY,True
+07_interval_mi_020/収縮期血圧/2022: sumE=sumY,True
+07_interval_mi_020/収縮期血圧/2023: sumE=sumY,True
+07_interval_mi_020/尿蛋白: numerator denominator and rate,True
+07_interval_mi_020/尿蛋白: E and logE,True
+07_interval_mi_020/尿蛋白/2018: sumE=sumY,True
+07_interval_mi_020/尿蛋白/2019: sumE=sumY,True
+07_interval_mi_020/尿蛋白/2020: sumE=sumY,True
+07_interval_mi_020/尿蛋白/2021: sumE=sumY,True
+07_interval_mi_020/尿蛋白/2022: sumE=sumY,True
+07_interval_mi_020/尿蛋白/2023: sumE=sumY,True
+07_interval_mi_020/ヘモグロビン: numerator denominator and rate,True
+07_interval_mi_020/ヘモグロビン: E and logE,True
+07_interval_mi_020/ヘモグロビン/2018: sumE=sumY,True
+07_interval_mi_020/ヘモグロビン/2019: sumE=sumY,True
+07_interval_mi_020/ヘモグロビン/2020: sumE=sumY,True
+07_interval_mi_020/ヘモグロビン/2021: sumE=sumY,True
+07_interval_mi_020/ヘモグロビン/2022: sumE=sumY,True
+07_interval_mi_020/ヘモグロビン/2023: sumE=sumY,True
+07_interval_mi_020/HbA1c: numerator denominator and rate,True
+07_interval_mi_020/HbA1c: E and logE,True
+07_interval_mi_020/HbA1c/2018: sumE=sumY,True
+07_interval_mi_020/HbA1c/2019: sumE=sumY,True
+07_interval_mi_020/HbA1c/2020: sumE=sumY,True
+07_interval_mi_020/HbA1c/2021: sumE=sumY,True
+07_interval_mi_020/HbA1c/2022: sumE=sumY,True
+07_interval_mi_020/HbA1c/2023: sumE=sumY,True
+07_interval_mi_020: saved shape and all data roundtrip,True
+All input hashes unchanged,True

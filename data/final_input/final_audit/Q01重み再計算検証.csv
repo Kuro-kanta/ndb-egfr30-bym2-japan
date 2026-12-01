@@ -1,0 +1,307 @@
+﻿check,passed,detail
+Frozen function exists: normalize,True,
+Frozen function exists: numeric,True,
+Frozen function exists: parse_excel,True,
+Frozen function exists: interpolate_iwaki,True,
+Frozen function exists: age_group,True,
+Frozen function exists: calculate,True,
+2018/BMI/pref:キー一意,True,
+2018/BMI/pref:行数,True,658/658
+2018/HbA1c/pref:キー一意,True,
+2018/HbA1c/pref:行数,True,564/564
+2018/eGFR/pref:キー一意,True,
+2018/eGFR/pref:行数,True,470/470
+2018/ヘモグロビン/pref:キー一意,True,
+2018/ヘモグロビン/pref:行数,True,282/282
+2018/pref:貧血男階層,True,
+2018/pref:貧血女階層,True,
+2018/収縮期血圧/pref:キー一意,True,
+2018/収縮期血圧/pref:行数,True,564/564
+2018/尿蛋白/pref:キー一意,True,
+2018/尿蛋白/pref:行数,True,470/470
+2019/BMI/pref:キー一意,True,
+2019/BMI/pref:行数,True,658/658
+2019/HbA1c/pref:キー一意,True,
+2019/HbA1c/pref:行数,True,564/564
+2019/eGFR/pref:キー一意,True,
+2019/eGFR/pref:行数,True,470/470
+2019/ヘモグロビン/pref:キー一意,True,
+2019/ヘモグロビン/pref:行数,True,282/282
+2019/pref:貧血男階層,True,
+2019/pref:貧血女階層,True,
+2019/収縮期血圧/pref:キー一意,True,
+2019/収縮期血圧/pref:行数,True,564/564
+2019/尿蛋白/pref:キー一意,True,
+2019/尿蛋白/pref:行数,True,470/470
+2020/BMI/pref:キー一意,True,
+2020/BMI/pref:行数,True,658/658
+2020/HbA1c/pref:キー一意,True,
+2020/HbA1c/pref:行数,True,564/564
+2020/eGFR/pref:キー一意,True,
+2020/eGFR/pref:行数,True,470/470
+2020/ヘモグロビン/pref:キー一意,True,
+2020/ヘモグロビン/pref:行数,True,282/282
+2020/pref:貧血男階層,True,
+2020/pref:貧血女階層,True,
+2020/収縮期血圧/pref:キー一意,True,
+2020/収縮期血圧/pref:行数,True,564/564
+2020/尿蛋白/pref:キー一意,True,
+2020/尿蛋白/pref:行数,True,470/470
+2021/BMI/pref:キー一意,True,
+2021/BMI/pref:行数,True,658/658
+2021/HbA1c/pref:キー一意,True,
+2021/HbA1c/pref:行数,True,564/564
+2021/eGFR/pref:キー一意,True,
+2021/eGFR/pref:行数,True,470/470
+2021/ヘモグロビン/pref:キー一意,True,
+2021/ヘモグロビン/pref:行数,True,282/282
+2021/pref:貧血男階層,True,
+2021/pref:貧血女階層,True,
+2021/収縮期血圧/pref:キー一意,True,
+2021/収縮期血圧/pref:行数,True,564/564
+2021/尿蛋白/pref:キー一意,True,
+2021/尿蛋白/pref:行数,True,470/470
+2022/BMI/pref:キー一意,True,
+2022/BMI/pref:行数,True,658/658
+2022/HbA1c/pref:キー一意,True,
+2022/HbA1c/pref:行数,True,564/564
+2022/eGFR/pref:キー一意,True,
+2022/eGFR/pref:行数,True,470/470
+2022/ヘモグロビン/pref:キー一意,True,
+2022/ヘモグロビン/pref:行数,True,282/282
+2022/pref:貧血男階層,True,
+2022/pref:貧血女階層,True,
+2022/収縮期血圧/pref:キー一意,True,
+2022/収縮期血圧/pref:行数,True,564/564
+2022/尿蛋白/pref:キー一意,True,
+2022/尿蛋白/pref:行数,True,470/470
+2023/BMI/pref:キー一意,True,
+2023/BMI/pref:行数,True,658/658
+2023/HbA1c/pref:キー一意,True,
+2023/HbA1c/pref:行数,True,564/564
+2023/eGFR/pref:キー一意,True,
+2023/eGFR/pref:行数,True,470/470
+2023/ヘモグロビン/pref:キー一意,True,
+2023/ヘモグロビン/pref:行数,True,282/282
+2023/pref:貧血男階層,True,
+2023/pref:貧血女階層,True,
+2023/収縮期血圧/pref:キー一意,True,
+2023/収縮期血圧/pref:行数,True,564/564
+2023/尿蛋白/pref:キー一意,True,
+2023/尿蛋白/pref:行数,True,470/470
+Prefecture age residual nonnegative,True,
+Complete prefecture age rows exact,True,
+Prefecture age fill preserves subtotals,True,
+Positive prefecture age weights,True,
+Fukushima reference two years/6906,True,
+Fukushima reference two years/6907,True,
+Fukushima reference two years/6908,True,
+Fukushima reference two years/6909,True,
+Fukushima reference two years/6910,True,
+Fukushima reference two years/6911,True,
+Fukushima reference two years/6912,True,
+Fukushima reference two years/6913,True,
+Fukushima reference two years/6914,True,
+Fukushima reference two years/6915,True,
+Fukushima reference two years/6916,True,
+Fukushima reference two years/6917,True,
+Fukushima reference two years/7636,True,
+Fukushima reference two years/7637,True,
+Fukushima reference two years/7638,True,
+Fukushima reference two years/7639,True,
+Fukushima reference two years/7640,True,
+Fukushima reference two years/7641,True,
+Fukushima 18 age profiles,True,
+Age weights sum to one,True,
+05_res_q01/eGFR:重み欠落なし,True,
+05_res_q01/eGFR:年齢配分の分母保存,True,
+05_res_q01/eGFR:年齢配分の分子保存,True,
+05_res_q01/eGFR:分子再配分の分母,True,
+05_res_q01/eGFR:補間後分子保存,True,
+05_res_q01/eGFR:年齢別の非負・分子≤分母,True,
+05_res_q01/eGFR:全国84層の基準率,True,
+05_res_q01/eGFR:335圏×6年,True,
+05_res_q01/eGFR:期待値正の有限値,True,
+05_res_q01/eGFR:logoffsetとSMR,True,
+05_res_q01/eGFR/2018:ΣE=Σy,True,0.0
+05_res_q01/eGFR/2019:ΣE=Σy,True,0.0
+05_res_q01/eGFR/2020:ΣE=Σy,True,0.0
+05_res_q01/eGFR/2021:ΣE=Σy,True,0.0
+05_res_q01/eGFR/2022:ΣE=Σy,True,0.0
+05_res_q01/eGFR/2023:ΣE=Σy,True,0.0
+05_res_q01/BMI:重み欠落なし,True,
+05_res_q01/BMI:年齢配分の分母保存,True,
+05_res_q01/BMI:年齢配分の分子保存,True,
+05_res_q01/BMI:分子再配分の分母,True,
+05_res_q01/BMI:補間後分子保存,True,
+05_res_q01/BMI:年齢別の非負・分子≤分母,True,
+05_res_q01/BMI:全国84層の基準率,True,
+05_res_q01/BMI:335圏×6年,True,
+05_res_q01/BMI:期待値正の有限値,True,
+05_res_q01/BMI:logoffsetとSMR,True,
+05_res_q01/BMI/2018:ΣE=Σy,True,0.0
+05_res_q01/BMI/2019:ΣE=Σy,True,0.0
+05_res_q01/BMI/2020:ΣE=Σy,True,0.0
+05_res_q01/BMI/2021:ΣE=Σy,True,0.0
+05_res_q01/BMI/2022:ΣE=Σy,True,0.0
+05_res_q01/BMI/2023:ΣE=Σy,True,0.0
+05_res_q01/収縮期血圧:重み欠落なし,True,
+05_res_q01/収縮期血圧:年齢配分の分母保存,True,
+05_res_q01/収縮期血圧:年齢配分の分子保存,True,
+05_res_q01/収縮期血圧:分子再配分の分母,True,
+05_res_q01/収縮期血圧:補間後分子保存,True,
+05_res_q01/収縮期血圧:年齢別の非負・分子≤分母,True,
+05_res_q01/収縮期血圧:全国84層の基準率,True,
+05_res_q01/収縮期血圧:335圏×6年,True,
+05_res_q01/収縮期血圧:期待値正の有限値,True,
+05_res_q01/収縮期血圧:logoffsetとSMR,True,
+05_res_q01/収縮期血圧/2018:ΣE=Σy,True,0.0
+05_res_q01/収縮期血圧/2019:ΣE=Σy,True,0.0
+05_res_q01/収縮期血圧/2020:ΣE=Σy,True,0.0
+05_res_q01/収縮期血圧/2021:ΣE=Σy,True,0.0
+05_res_q01/収縮期血圧/2022:ΣE=Σy,True,0.0
+05_res_q01/収縮期血圧/2023:ΣE=Σy,True,0.0
+05_res_q01/尿蛋白:重み欠落なし,True,
+05_res_q01/尿蛋白:年齢配分の分母保存,True,
+05_res_q01/尿蛋白:年齢配分の分子保存,True,
+05_res_q01/尿蛋白:分子再配分の分母,True,
+05_res_q01/尿蛋白:補間後分子保存,True,
+05_res_q01/尿蛋白:年齢別の非負・分子≤分母,True,
+05_res_q01/尿蛋白:全国84層の基準率,True,
+05_res_q01/尿蛋白:335圏×6年,True,
+05_res_q01/尿蛋白:期待値正の有限値,True,
+05_res_q01/尿蛋白:logoffsetとSMR,True,
+05_res_q01/尿蛋白/2018:ΣE=Σy,True,0.0
+05_res_q01/尿蛋白/2019:ΣE=Σy,True,0.0
+05_res_q01/尿蛋白/2020:ΣE=Σy,True,0.0
+05_res_q01/尿蛋白/2021:ΣE=Σy,True,0.0
+05_res_q01/尿蛋白/2022:ΣE=Σy,True,0.0
+05_res_q01/尿蛋白/2023:ΣE=Σy,True,0.0
+05_res_q01/ヘモグロビン:重み欠落なし,True,
+05_res_q01/ヘモグロビン:年齢配分の分母保存,True,
+05_res_q01/ヘモグロビン:年齢配分の分子保存,True,
+05_res_q01/ヘモグロビン:分子再配分の分母,True,
+05_res_q01/ヘモグロビン:補間後分子保存,True,
+05_res_q01/ヘモグロビン:年齢別の非負・分子≤分母,True,
+05_res_q01/ヘモグロビン:全国84層の基準率,True,
+05_res_q01/ヘモグロビン:335圏×6年,True,
+05_res_q01/ヘモグロビン:期待値正の有限値,True,
+05_res_q01/ヘモグロビン:logoffsetとSMR,True,
+05_res_q01/ヘモグロビン/2018:ΣE=Σy,True,0.0
+05_res_q01/ヘモグロビン/2019:ΣE=Σy,True,0.0
+05_res_q01/ヘモグロビン/2020:ΣE=Σy,True,0.0
+05_res_q01/ヘモグロビン/2021:ΣE=Σy,True,0.0
+05_res_q01/ヘモグロビン/2022:ΣE=Σy,True,0.0
+05_res_q01/ヘモグロビン/2023:ΣE=Σy,True,0.0
+05_res_q01/HbA1c:重み欠落なし,True,
+05_res_q01/HbA1c:年齢配分の分母保存,True,
+05_res_q01/HbA1c:年齢配分の分子保存,True,
+05_res_q01/HbA1c:分子再配分の分母,True,
+05_res_q01/HbA1c:補間後分子保存,True,
+05_res_q01/HbA1c:年齢別の非負・分子≤分母,True,
+05_res_q01/HbA1c:全国84層の基準率,True,
+05_res_q01/HbA1c:335圏×6年,True,
+05_res_q01/HbA1c:期待値正の有限値,True,
+05_res_q01/HbA1c:logoffsetとSMR,True,
+05_res_q01/HbA1c/2018:ΣE=Σy,True,0.0
+05_res_q01/HbA1c/2019:ΣE=Σy,True,0.0
+05_res_q01/HbA1c/2020:ΣE=Σy,True,0.0
+05_res_q01/HbA1c/2021:ΣE=Σy,True,0.0
+05_res_q01/HbA1c/2022:ΣE=Σy,True,0.0
+05_res_q01/HbA1c/2023:ΣE=Σy,True,0.0
+06_res_bounded_q01/eGFR:重み欠落なし,True,
+06_res_bounded_q01/eGFR:年齢配分の分母保存,True,
+06_res_bounded_q01/eGFR:年齢配分の分子保存,True,
+06_res_bounded_q01/eGFR:分子再配分の分母,True,
+06_res_bounded_q01/eGFR:補間後分子保存,True,
+06_res_bounded_q01/eGFR:年齢別の非負・分子≤分母,True,
+06_res_bounded_q01/eGFR:全国84層の基準率,True,
+06_res_bounded_q01/eGFR:335圏×6年,True,
+06_res_bounded_q01/eGFR:期待値正の有限値,True,
+06_res_bounded_q01/eGFR:logoffsetとSMR,True,
+06_res_bounded_q01/eGFR/2018:ΣE=Σy,True,0.0
+06_res_bounded_q01/eGFR/2019:ΣE=Σy,True,0.0
+06_res_bounded_q01/eGFR/2020:ΣE=Σy,True,0.0
+06_res_bounded_q01/eGFR/2021:ΣE=Σy,True,0.0
+06_res_bounded_q01/eGFR/2022:ΣE=Σy,True,0.0
+06_res_bounded_q01/eGFR/2023:ΣE=Σy,True,0.0
+06_res_bounded_q01/BMI:重み欠落なし,True,
+06_res_bounded_q01/BMI:年齢配分の分母保存,True,
+06_res_bounded_q01/BMI:年齢配分の分子保存,True,
+06_res_bounded_q01/BMI:分子再配分の分母,True,
+06_res_bounded_q01/BMI:補間後分子保存,True,
+06_res_bounded_q01/BMI:年齢別の非負・分子≤分母,True,
+06_res_bounded_q01/BMI:全国84層の基準率,True,
+06_res_bounded_q01/BMI:335圏×6年,True,
+06_res_bounded_q01/BMI:期待値正の有限値,True,
+06_res_bounded_q01/BMI:logoffsetとSMR,True,
+06_res_bounded_q01/BMI/2018:ΣE=Σy,True,0.0
+06_res_bounded_q01/BMI/2019:ΣE=Σy,True,0.0
+06_res_bounded_q01/BMI/2020:ΣE=Σy,True,0.0
+06_res_bounded_q01/BMI/2021:ΣE=Σy,True,0.0
+06_res_bounded_q01/BMI/2022:ΣE=Σy,True,0.0
+06_res_bounded_q01/BMI/2023:ΣE=Σy,True,0.0
+06_res_bounded_q01/収縮期血圧:重み欠落なし,True,
+06_res_bounded_q01/収縮期血圧:年齢配分の分母保存,True,
+06_res_bounded_q01/収縮期血圧:年齢配分の分子保存,True,
+06_res_bounded_q01/収縮期血圧:分子再配分の分母,True,
+06_res_bounded_q01/収縮期血圧:補間後分子保存,True,
+06_res_bounded_q01/収縮期血圧:年齢別の非負・分子≤分母,True,
+06_res_bounded_q01/収縮期血圧:全国84層の基準率,True,
+06_res_bounded_q01/収縮期血圧:335圏×6年,True,
+06_res_bounded_q01/収縮期血圧:期待値正の有限値,True,
+06_res_bounded_q01/収縮期血圧:logoffsetとSMR,True,
+06_res_bounded_q01/収縮期血圧/2018:ΣE=Σy,True,0.0
+06_res_bounded_q01/収縮期血圧/2019:ΣE=Σy,True,0.0
+06_res_bounded_q01/収縮期血圧/2020:ΣE=Σy,True,0.0
+06_res_bounded_q01/収縮期血圧/2021:ΣE=Σy,True,0.0
+06_res_bounded_q01/収縮期血圧/2022:ΣE=Σy,True,0.0
+06_res_bounded_q01/収縮期血圧/2023:ΣE=Σy,True,0.0
+06_res_bounded_q01/尿蛋白:重み欠落なし,True,
+06_res_bounded_q01/尿蛋白:年齢配分の分母保存,True,
+06_res_bounded_q01/尿蛋白:年齢配分の分子保存,True,
+06_res_bounded_q01/尿蛋白:分子再配分の分母,True,
+06_res_bounded_q01/尿蛋白:補間後分子保存,True,
+06_res_bounded_q01/尿蛋白:年齢別の非負・分子≤分母,True,
+06_res_bounded_q01/尿蛋白:全国84層の基準率,True,
+06_res_bounded_q01/尿蛋白:335圏×6年,True,
+06_res_bounded_q01/尿蛋白:期待値正の有限値,True,
+06_res_bounded_q01/尿蛋白:logoffsetとSMR,True,
+06_res_bounded_q01/尿蛋白/2018:ΣE=Σy,True,0.0
+06_res_bounded_q01/尿蛋白/2019:ΣE=Σy,True,0.0
+06_res_bounded_q01/尿蛋白/2020:ΣE=Σy,True,0.0
+06_res_bounded_q01/尿蛋白/2021:ΣE=Σy,True,0.0
+06_res_bounded_q01/尿蛋白/2022:ΣE=Σy,True,0.0
+06_res_bounded_q01/尿蛋白/2023:ΣE=Σy,True,0.0
+06_res_bounded_q01/ヘモグロビン:重み欠落なし,True,
+06_res_bounded_q01/ヘモグロビン:年齢配分の分母保存,True,
+06_res_bounded_q01/ヘモグロビン:年齢配分の分子保存,True,
+06_res_bounded_q01/ヘモグロビン:分子再配分の分母,True,
+06_res_bounded_q01/ヘモグロビン:補間後分子保存,True,
+06_res_bounded_q01/ヘモグロビン:年齢別の非負・分子≤分母,True,
+06_res_bounded_q01/ヘモグロビン:全国84層の基準率,True,
+06_res_bounded_q01/ヘモグロビン:335圏×6年,True,
+06_res_bounded_q01/ヘモグロビン:期待値正の有限値,True,
+06_res_bounded_q01/ヘモグロビン:logoffsetとSMR,True,
+06_res_bounded_q01/ヘモグロビン/2018:ΣE=Σy,True,0.0
+06_res_bounded_q01/ヘモグロビン/2019:ΣE=Σy,True,0.0
+06_res_bounded_q01/ヘモグロビン/2020:ΣE=Σy,True,0.0
+06_res_bounded_q01/ヘモグロビン/2021:ΣE=Σy,True,0.0
+06_res_bounded_q01/ヘモグロビン/2022:ΣE=Σy,True,0.0
+06_res_bounded_q01/ヘモグロビン/2023:ΣE=Σy,True,0.0
+06_res_bounded_q01/HbA1c:重み欠落なし,True,
+06_res_bounded_q01/HbA1c:年齢配分の分母保存,True,
+06_res_bounded_q01/HbA1c:年齢配分の分子保存,True,
+06_res_bounded_q01/HbA1c:分子再配分の分母,True,
+06_res_bounded_q01/HbA1c:補間後分子保存,True,
+06_res_bounded_q01/HbA1c:年齢別の非負・分子≤分母,True,
+06_res_bounded_q01/HbA1c:全国84層の基準率,True,
+06_res_bounded_q01/HbA1c:335圏×6年,True,
+06_res_bounded_q01/HbA1c:期待値正の有限値,True,
+06_res_bounded_q01/HbA1c:logoffsetとSMR,True,
+06_res_bounded_q01/HbA1c/2018:ΣE=Σy,True,0.0
+06_res_bounded_q01/HbA1c/2019:ΣE=Σy,True,0.0
+06_res_bounded_q01/HbA1c/2020:ΣE=Σy,True,0.0
+06_res_bounded_q01/HbA1c/2021:ΣE=Σy,True,0.0
+06_res_bounded_q01/HbA1c/2022:ΣE=Σy,True,0.0
+06_res_bounded_q01/HbA1c/2023:ΣE=Σy,True,0.0

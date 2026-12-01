@@ -1,0 +1,133 @@
+{
+ "base": "statistical engine of the validated analysis kit; publication edits (legends, comments, console messages, personal paths) are text-only; the recorded base hash includes them (see CHANGES_FROM_ORIGINAL_KITS.md); 2026-11-10: urine protein 2+ kit (尿蛋白2plus_主分析一式_20261109): the urine-protein covariate variable and its labels changed in _lib/05_registry.R, 03_Fig2 and 08_Tables (e1_kit_copy_sha256 = the file in NDB_eGFR30_E1_agesma_kit_20261031)",
+ "files": [
+  {
+   "file": "_lib/00_setup.R",
+   "base_copy_sha256": "dfe5694208c93d85b885fb6f75ff24f17b6ccc354404354fcaeea7a2dbc68d56",
+   "copy_sha256": "dfe5694208c93d85b885fb6f75ff24f17b6ccc354404354fcaeea7a2dbc68d56",
+   "changes": [
+    "publication edit: figure-legend strings / personal path removed (text only)"
+   ]
+  },
+  {
+   "file": "_lib/01_graph.R",
+   "base_copy_sha256": "bacb14f583b5a38d9345a8c61b002d2b4082a7269cab6211d59bd22f00552ca2",
+   "copy_sha256": "bacb14f583b5a38d9345a8c61b002d2b4082a7269cab6211d59bd22f00552ca2",
+   "changes": []
+  },
+  {
+   "file": "_lib/02_data.R",
+   "base_copy_sha256": "aa0c77f6efe0c3d5edf07309522e08b491b6f36a57548a10e84365b6b5864209",
+   "copy_sha256": "c07a249be283a902b0ce49f26182a2aeaf4ac852f79ffe8ccb72bfb65515d473",
+   "changes": [
+    "disable the legacy HbA1c >5% median+3MAD cap; report values only"
+   ]
+  },
+  {
+   "file": "_lib/03_fit.R",
+   "base_copy_sha256": "3bdf265395143609745ba70dcac3a155fb974a7eef4367b808b5cdbed3c017b7",
+   "copy_sha256": "3bdf265395143609745ba70dcac3a155fb974a7eef4367b808b5cdbed3c017b7",
+   "changes": []
+  },
+  {
+   "file": "_lib/04_extract.R",
+   "base_copy_sha256": "2ca6504bedf57db901ab11db9f0daf6a97c6a203c2d6030fd98aa1dcfe4ddabd",
+   "copy_sha256": "2ca6504bedf57db901ab11db9f0daf6a97c6a203c2d6030fd98aa1dcfe4ddabd",
+   "changes": []
+  },
+  {
+   "file": "_lib/05_registry.R",
+   "base_copy_sha256": "ccbdc70cc107b599e5aaebeb51adba9478a304fc46faf109025d5c15389562b7",
+   "copy_sha256": "d777501167c83b5bf259e3c3d2938e74de1c241353f53ad3f68c9f1910bc63eb",
+   "changes": [
+    "2026-11-10 (urine protein 2+ kit): model variable 尿蛋白_1plus_pct_z renamed to 尿蛋白_2plus_pct_z in CLIN_EGFR and its label set to 尿蛋白2+以上割合 (covariate is now the proportion with dipstick proteinuria >=2+; estimation otherwise unchanged)"
+   ],
+   "e1_kit_copy_sha256": "ccbdc70cc107b599e5aaebeb51adba9478a304fc46faf109025d5c15389562b7"
+  },
+  {
+   "file": "_lib/06_report.R",
+   "base_copy_sha256": "dc03cc2e46b8f776485139aae5d4c7b9580bf46ed564ce78b5fe372347f1d5d6",
+   "copy_sha256": "dc03cc2e46b8f776485139aae5d4c7b9580bf46ed564ce78b5fe372347f1d5d6",
+   "changes": []
+  },
+  {
+   "file": "_setup_A30.R",
+   "base_copy_sha256": "61dc821957697560e90212c909f813c83f8704fff290102046bd8d5c555a51ce",
+   "copy_sha256": "61dc821957697560e90212c909f813c83f8704fff290102046bd8d5c555a51ce",
+   "changes": []
+  },
+  {
+   "file": "_registry_C.R",
+   "base_copy_sha256": "2c4d9d39368cca2191c517014d1efd35ce64fdcd682976577cb2f348024868ba",
+   "copy_sha256": "2c4d9d39368cca2191c517014d1efd35ce64fdcd682976577cb2f348024868ba",
+   "changes": []
+  },
+  {
+   "file": "02_Fig1_超過確率地図.R",
+   "base_copy_sha256": "d1f0a7e9b678e3c6e3debdc98804242624fc21e17cf55123cd1d70e3fdd2eb37",
+   "copy_sha256": "d1f0a7e9b678e3c6e3debdc98804242624fc21e17cf55123cd1d70e3fdd2eb37",
+   "changes": [
+    "publication edit: figure-legend strings / personal path removed (text only)"
+   ]
+  },
+  {
+   "file": "03_Fig2_フォレストプロット.R",
+   "base_copy_sha256": "caab528416f89e1fd219bf3485a127518c53d67473b64881147aa7e4363b1c78",
+   "copy_sha256": "3ab9e1b21a9552f51c712c5653029d35098f52ee1557c1b4c6e34e7ccfefb6fa",
+   "changes": [
+    "publication edit: figure-legend strings / personal path removed (text only)",
+    "2026-11-10 (urine protein 2+ kit): Figure 2 variable 尿蛋白_2plus_pct_z and labels 尿蛋白 2+以上割合 / Proteinuria >=2+ (text and variable name only)"
+   ],
+   "e1_kit_copy_sha256": "caab528416f89e1fd219bf3485a127518c53d67473b64881147aa7e4363b1c78"
+  },
+  {
+   "file": "04_単純傾斜CrI_lincomb.R",
+   "base_copy_sha256": "b1ec6726832789b6fd6c073f9eef89c9666551ade9033bac18d223d8a322c70d",
+   "copy_sha256": "b1ec6726832789b6fd6c073f9eef89c9666551ade9033bac18d223d8a322c70d",
+   "changes": []
+  },
+  {
+   "file": "05_Fig3_単純傾斜.R",
+   "base_copy_sha256": "3f188c2ea3263a047a82943d009a11e8778e2cde505c7c86f2f30b7c44b81b5a",
+   "copy_sha256": "3f188c2ea3263a047a82943d009a11e8778e2cde505c7c86f2f30b7c44b81b5a",
+   "changes": [
+    "publication edit: figure-legend strings / personal path removed (text only)"
+   ]
+  },
+  {
+   "file": "06_Fig4_同時効果グリッド.R",
+   "base_copy_sha256": "6026e1ed7ca8582e95283b0ed4389a5227fd0763d48e63f04a471b69885db7a5",
+   "copy_sha256": "6026e1ed7ca8582e95283b0ed4389a5227fd0763d48e63f04a471b69885db7a5",
+   "changes": [
+    "publication edit: figure-legend strings / personal path removed (text only)"
+   ]
+  },
+  {
+   "file": "07_RQ1補助診断_funnel_過剰分散_Moran.R",
+   "base_copy_sha256": "90a5c9ba86d510ebf702991d11002c4f75fef3b5456bcf1175bf8ed6d8d30ede",
+   "copy_sha256": "90a5c9ba86d510ebf702991d11002c4f75fef3b5456bcf1175bf8ed6d8d30ede",
+   "changes": []
+  },
+  {
+   "file": "08_Tables_LANWPC_docx.R",
+   "base_copy_sha256": "0a0c729740dd6e5d01828ee86ef28fcc741ca22f4397e707c18043a28abeddf4",
+   "copy_sha256": "dc23b08677f32ecd29ffa1fd7d9bfde160bd76b12317209f2802344004fe65d3",
+   "changes": [
+    "2026-11-10 (urine protein 2+ kit): table rows use 尿蛋白_2plus_pct_z and labels 尿蛋白 2+以上割合 / Proteinuria >=2+ (coefficient table and variable-definition table; text and variable name only)"
+   ],
+   "e1_kit_copy_sha256": "0a0c729740dd6e5d01828ee86ef28fcc741ca22f4397e707c18043a28abeddf4"
+  },
+  {
+   "file": "09_TableS4_時空間構造選択_WAIC.R",
+   "base_copy_sha256": "deeccd024fddc31986955a3f27a4f63a595ad297ab3663195bc120c3fe470e48",
+   "copy_sha256": "deeccd024fddc31986955a3f27a4f63a595ad297ab3663195bc120c3fe470e48",
+   "changes": []
+  },
+  {
+   "file": "01_主分析_BYM2_eGFR30.R",
+   "base_copy_sha256": "7e89a91dfbaf7f1113e733727313820ab5f5b3c9f2d72dcc1094397a1a8c278b",
+   "copy_sha256": "7e89a91dfbaf7f1113e733727313820ab5f5b3c9f2d72dcc1094397a1a8c278b",
+   "changes": []
+  }
+ ]
+}

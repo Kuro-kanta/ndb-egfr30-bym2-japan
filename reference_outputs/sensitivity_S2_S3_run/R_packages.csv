@@ -1,0 +1,7 @@
+"package","available","version"
+"INLA",TRUE,"25.10.19"
+"sf",TRUE,"1.1.1"
+"spdep",TRUE,"1.4.2"
+"dplyr",TRUE,"1.2.1"
+"officer",TRUE,"0.7.6"
+"flextable",TRUE,"0.10.0"

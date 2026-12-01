@@ -1,0 +1,3 @@
+"dataset","model_id","mode_status","n_fixed","waic","elapsed_sec","stored_data_check"
+"02_one_agefloor","C4",0,15,15453.4920458737,185.316419124603,"y and E match validated panel"
+"02_one_agefloor","C4i",0,16,15439.0998628551,245.546221017838,"y and E match validated panel"

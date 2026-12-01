@@ -1,0 +1,23 @@
+﻿"id","group","label","n_covs","covariates","max_VIF","BKW_kappa"
+"C4","参照","C4（主分析の再推定）",14,"特定健診受診率_z; JADI_rank_z; Bonding_SC_z; Bridging_SC_z; Linking_SC_z; nephrologists_multi_per_10k_z; hospitals_per_10k_z; clinics_per_10k_z; ph_nurses_per_10k_z; HbA1c_8.0_pct_z; SBP_140_pct_z; 尿蛋白_2plus_pct_z; BMI_ge25_pct_z; ヘモグロビン_貧血_pct_z",2.805,4.496
+"C4i","参照","C4i（主分析の再推定）",15,"特定健診受診率_z; JADI_rank_z; Bonding_SC_z; Bridging_SC_z; Linking_SC_z; nephrologists_multi_per_10k_z; hospitals_per_10k_z; clinics_per_10k_z; ph_nurses_per_10k_z; HbA1c_8.0_pct_z; SBP_140_pct_z; 尿蛋白_2plus_pct_z; BMI_ge25_pct_z; ヘモグロビン_貧血_pct_z; Bridging_x_phnurse",3.311,4.625
+"C4nu","臨床除外","C4 − 尿蛋白2+以上割合",13,"特定健診受診率_z; JADI_rank_z; Bonding_SC_z; Bridging_SC_z; Linking_SC_z; nephrologists_multi_per_10k_z; hospitals_per_10k_z; clinics_per_10k_z; ph_nurses_per_10k_z; HbA1c_8.0_pct_z; SBP_140_pct_z; BMI_ge25_pct_z; ヘモグロビン_貧血_pct_z",2.785,4.395
+"C4inu","臨床除外","C4i − 尿蛋白2+以上割合",14,"特定健診受診率_z; JADI_rank_z; Bonding_SC_z; Bridging_SC_z; Linking_SC_z; nephrologists_multi_per_10k_z; hospitals_per_10k_z; clinics_per_10k_z; ph_nurses_per_10k_z; HbA1c_8.0_pct_z; SBP_140_pct_z; BMI_ge25_pct_z; ヘモグロビン_貧血_pct_z; Bridging_x_phnurse",3.113,4.486
+"C4nc","臨床除外","C4 − 臨床5指標",9,"特定健診受診率_z; JADI_rank_z; Bonding_SC_z; Bridging_SC_z; Linking_SC_z; nephrologists_multi_per_10k_z; hospitals_per_10k_z; clinics_per_10k_z; ph_nurses_per_10k_z",2.268,3.297
+"C4inc","臨床除外","C4i − 臨床5指標",10,"特定健診受診率_z; JADI_rank_z; Bonding_SC_z; Bridging_SC_z; Linking_SC_z; nephrologists_multi_per_10k_z; hospitals_per_10k_z; clinics_per_10k_z; ph_nurses_per_10k_z; Bridging_x_phnurse",2.661,3.455
+"U00","未調整","共変量なし（ヌルモデル）",0,"",NA,NA
+"U01","未調整","単変量: 特定健診受診率",1,"特定健診受診率_z",NA,NA
+"U02","未調整","単変量: 地域剥奪指標(JADI)順位",1,"JADI_rank_z",NA,NA
+"U03","未調整","単変量: 結束型SC",1,"Bonding_SC_z",NA,NA
+"U04","未調整","単変量: 橋渡し型SC",1,"Bridging_SC_z",NA,NA
+"U05","未調整","単変量: 連結型SC",1,"Linking_SC_z",NA,NA
+"U06","未調整","単変量: 腎臓内科医師数(複数回答)",1,"nephrologists_multi_per_10k_z",NA,NA
+"U07","未調整","単変量: 一般病院数",1,"hospitals_per_10k_z",NA,NA
+"U08","未調整","単変量: 一般診療所数",1,"clinics_per_10k_z",NA,NA
+"U09","未調整","単変量: 行政保健師数",1,"ph_nurses_per_10k_z",NA,NA
+"U10","未調整","単変量: HbA1c8.0%以上割合",1,"HbA1c_8.0_pct_z",NA,NA
+"U11","未調整","単変量: 収縮期血圧140以上割合",1,"SBP_140_pct_z",NA,NA
+"U12","未調整","単変量: 尿蛋白2+以上割合",1,"尿蛋白_2plus_pct_z",NA,NA
+"U13","未調整","単変量: BMI25以上割合",1,"BMI_ge25_pct_z",NA,NA
+"U14","未調整","単変量: 貧血(ヘモグロビン低値)割合",1,"ヘモグロビン_貧血_pct_z",NA,NA
+"UIX","未調整","橋渡し型SC＋行政保健師数＋積のみ",3,"Bridging_SC_z; ph_nurses_per_10k_z; Bridging_x_phnurse",1.51,1.956

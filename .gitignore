@@ -1,0 +1,13 @@
+# outputs written by the kits (each run creates a new timestamped folder)
+code/*/runs/
+code/*/checks/
+code/table1/outputs/
+# R and Python by-products
+.Rhistory
+.RData
+.Rproj.user/
+__pycache__/
+# operating-system files
+.DS_Store
+Thumbs.db
+desktop.ini

@@ -1,0 +1,4 @@
+Figure 2  Rate ratios for eGFR<30 per 1-SD increase in each covariate
+
+Filled markers indicate 95% credible intervals excluding 1. Circles = main model; triangles = interaction model. Both models include BYM2 (spatial) + RW1 (temporal) + Type I space-time interaction.
+

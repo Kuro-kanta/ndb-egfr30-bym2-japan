@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this data or code, please cite the associated article (reference to be added after publication) and this repository."
+title: "Data and code: eGFR < 30 mL/min/1.73 m² among health-checkup examinees in 335 secondary medical areas of Japan, FY2018–2023"
+type: software
+authors:
+  - family-names: Kuroiwa
+    given-names: K
+  - family-names: Okada
+    given-names: Y
+  - family-names: Hagiwara
+    given-names: M
+  - family-names: Yamagata
+    given-names: K
+version: 1.0.0
+license: MIT
+keywords:
+  - chronic kidney disease
+  - eGFR
+  - small-area estimation
+  - BYM2
+  - R-INLA
+  - social capital
+  - NDB Open Data
+  - Japan

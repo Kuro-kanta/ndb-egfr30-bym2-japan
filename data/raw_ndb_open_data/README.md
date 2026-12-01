@@ -1,0 +1,16 @@
+# Source tables: NDB Open Data (specific health checkups, FY2018–2023)
+
+**English.** `source_manifest.csv` lists the 78 Excel tables published by the Ministry of Health, Labour and Welfare (NDB Open Data, specific health checkups, 6th–11th editions) from which the analysis dataset was built. **The Excel files themselves are not part of this package**; they can be downloaded again from the official pages given in the manifest. The column `sha256` is the SHA-256 of each file as published, so that a re-downloaded file can be compared with the file the authors used.
+
+| Group | Tables | Content |
+|---|---:|---|
+| `eGFR`, `BMI`, `HbA1c`, `ヘモグロビン`, `収縮期血圧`, `尿蛋白` | 12 each | FY2018–2023 (6th–11th edition) × {secondary medical area, prefecture} |
+| `質問票Q01` | 6 | Standard questionnaire item 1 by secondary medical area, FY2018–2023 (health-check uptake rate and Q01 weights) |
+
+Columns of `source_manifest.csv`: `分類` (category), `指標` (indicator), `年` (fiscal year), `回` (edition number N = year − 2012), `単位` (secondary medical area or prefecture), `ファイル` (file name as used in the authors' preprocessing), `sha256`, `取得区分` (kind of acquisition), `取得URL` (direct download URL), `公式ページURL` (official page), `取得日` (date on which the entry was recorded and the file checked; for entries whose `取得区分` is `existing_downloaded_xlsx_snapshot` the file itself comes from an earlier download of the same official page).
+The 72 indicator tables carry the official page URL and the record date (2026-10-15); the direct download URL is empty for 31 of them (files from earlier downloads of the same official pages). The 6 questionnaire tables carry neither an official page URL nor a retrieval date; five of them have a direct download URL (`取得区分` = `厚労省公式xlsx`), the FY2023 table has none because it is a local copy taken from the FY2023 (11th edition) download.
+Values of `取得区分`: `official_xlsx_download_20261015` (downloaded from the official page on 2026-10-15), `existing_downloaded_xlsx_snapshot` (taken from an earlier download of the same official page), `厚労省公式xlsx` (official file of the questionnaire tables), `official_redownload_matches_previous_hash_original_locked` (one file re-downloaded on 2026-10-15 and found identical in SHA-256 to the earlier copy) and `ローカル複写(第11回ダウンロード由来)` (local copy from the 11th-edition download).
+
+Notes on the tables: the hemoglobin tables have a different column layout from the other indicators (numeric blocks: men in columns E–L, women in columns Q–X; columns A–D and M–P repeat the area identifiers); all urine-protein tables carry an additional trailing block "判別不可" (not attributable), which is not used because only the 335 secondary medical areas are analysed. Terms of use of the source data: see the top-level `README.md` (section 7).
+
+**日本語.** 解析データの作成に用いた、厚生労働省 NDBオープンデータ（特定健診、第6〜11回）の公表Excel 78本の一覧です。**Excelファイル自体は本パッケージに含めていません**。`source_manifest.csv` の公式ページから再取得できます。`sha256` 列は公表時のファイルの SHA-256 で、再取得したファイルとの同一性確認に使えます。検査値72本は公式ページURLと取得日（2026-10-15）を記録しています。質問票Q01の6本には公式ページURLと取得日の記録がなく、直接ダウンロードURLが空の32本は、検査値31本（同じ公式ページから過去に取得済みのファイル）と、質問票Q01の2023年度1本（第11回ダウンロード由来のローカル複写）です。ヘモグロビンの原本は列構成が他の指標と異なり（数値ブロックは男性 E〜L 列、女性 Q〜X 列）、尿蛋白の xlsx 末尾の「判別不可」ブロックは解析が335圏のみを使うため使用しません。元データの利用条件はトップの `README.md`（第7節）を参照してください。

@@ -1,0 +1,5 @@
+Figure 1  Between-area disparities in eGFR<30 across 335 secondary medical areas (2018–2023)
+
+(a) Spatial relative risk (posterior median)  (b) Classification by Bayesian exceedance probability
+Covariate-free model; the random-effect structure was selected by WAIC comparison among S0–S4. RR is the area-level spatial relative risk relative to the national average. Inset (bottom right): Okinawa (5 areas) and Amami.
+

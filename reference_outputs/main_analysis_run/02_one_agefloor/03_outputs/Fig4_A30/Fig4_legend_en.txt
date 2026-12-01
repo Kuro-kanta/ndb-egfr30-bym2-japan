@@ -1,0 +1,5 @@
+Figure 4  Joint association of public health nurse staffing and bridging social capital (rate ratios with a common reference)
+
+(a) Posterior median rate ratio  (b) Classification by 95% credible interval
+Reference is the national mean of both variables (z = 0; open circle). Contours are drawn every 0·05 rate-ratio units; the bold contour marks a rate ratio of 1. Black points are the 2010 region-years (335 areas × 6 years). The whitened area lies outside the 95% highest-density region of the observed data and represents extrapolation; estimates there should not be interpreted. The two variables are positively correlated (r = +0·484), so observations concentrate along the diagonal. Combinations in which the two variables diverge (e.g. abundant nurses with scarce bridging social capital) are therefore largely unobserved. The standardised nurse score has an observed lower bound of −1·36; values below this are not plotted. The surface is determined analytically by three coefficients (nurses, bridging social capital, and their interaction) and rests on the same estimation as Figure 3.
+

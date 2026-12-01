@@ -1,0 +1,3 @@
+# Keep every file byte-identical on all platforms (no line-ending conversion);
+# the SHA-256 checks of the kits and of verification/verify_package.py require this.
+* -text

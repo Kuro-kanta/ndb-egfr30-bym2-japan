@@ -1,0 +1,5 @@
+Figure 3  Simple slopes of public health nurses across levels of bridging social capital
+
+(a) Simple slopes of public health nurses across levels of bridging social capital. (b) Observed distribution of standardised bridging social capital.
+Bottom panel shows the observed distribution of standardised bridging social capital (335 areas × 6 years = 2010 region-years). Solid line = main (interaction) model estimate; band = 95% CrI; grey vertical band = 95% CrI for the reversal point. Estimates computed over z in [−2, 2] (4·6% of observations have |z|>2 and fall outside this range).
+

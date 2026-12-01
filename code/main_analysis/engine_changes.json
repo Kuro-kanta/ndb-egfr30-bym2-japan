@@ -1,0 +1,165 @@
+{
+ "base": "statistical engine of the validated analysis kit; publication edits (legends, comments, console messages, personal paths) are text-only; the recorded base hash includes them (see CHANGES_FROM_ORIGINAL_KITS.md); since 2026-10-29 steps 04 and 06 (shared posterior draws) and step 08 (footnote marks of Tables 2 and 3) differ from the validated base and steps 10-12 are new (see CHANGES_FROM_ORIGINAL_KITS.md, item 10); 2026-10-31: E1 kit (expected counts from the published age cells of each area) with two text-only figure/table edits (see README_E1.md); 2026-11-10: urine protein 2+ kit (尿蛋白2plus_主分析一式_20261109): the urine-protein covariate variable and its labels changed in _lib/05_registry.R, 03_Fig2 and 08_Tables (e1_kit_copy_sha256 = the file in NDB_eGFR30_E1_agesma_kit_20261031)",
+ "files": [
+  {
+   "file": "_lib/00_setup.R",
+   "base_copy_sha256": "dfe5694208c93d85b885fb6f75ff24f17b6ccc354404354fcaeea7a2dbc68d56",
+   "copy_sha256": "dfe5694208c93d85b885fb6f75ff24f17b6ccc354404354fcaeea7a2dbc68d56",
+   "changes": [
+    "publication edit: figure-legend strings / personal path removed (text only)"
+   ]
+  },
+  {
+   "file": "_lib/01_graph.R",
+   "base_copy_sha256": "bacb14f583b5a38d9345a8c61b002d2b4082a7269cab6211d59bd22f00552ca2",
+   "copy_sha256": "bacb14f583b5a38d9345a8c61b002d2b4082a7269cab6211d59bd22f00552ca2",
+   "changes": []
+  },
+  {
+   "file": "_lib/02_data.R",
+   "base_copy_sha256": "aa0c77f6efe0c3d5edf07309522e08b491b6f36a57548a10e84365b6b5864209",
+   "copy_sha256": "c07a249be283a902b0ce49f26182a2aeaf4ac852f79ffe8ccb72bfb65515d473",
+   "changes": [
+    "disable the legacy HbA1c >5% median+3MAD cap; report values only"
+   ]
+  },
+  {
+   "file": "_lib/03_fit.R",
+   "base_copy_sha256": "3bdf265395143609745ba70dcac3a155fb974a7eef4367b808b5cdbed3c017b7",
+   "copy_sha256": "3bdf265395143609745ba70dcac3a155fb974a7eef4367b808b5cdbed3c017b7",
+   "changes": []
+  },
+  {
+   "file": "_lib/04_extract.R",
+   "base_copy_sha256": "2ca6504bedf57db901ab11db9f0daf6a97c6a203c2d6030fd98aa1dcfe4ddabd",
+   "copy_sha256": "2ca6504bedf57db901ab11db9f0daf6a97c6a203c2d6030fd98aa1dcfe4ddabd",
+   "changes": []
+  },
+  {
+   "file": "_lib/05_registry.R",
+   "base_copy_sha256": "ccbdc70cc107b599e5aaebeb51adba9478a304fc46faf109025d5c15389562b7",
+   "copy_sha256": "d777501167c83b5bf259e3c3d2938e74de1c241353f53ad3f68c9f1910bc63eb",
+   "changes": [
+    "2026-11-10 (urine protein 2+ kit): model variable 尿蛋白_1plus_pct_z renamed to 尿蛋白_2plus_pct_z in CLIN_EGFR and its label set to 尿蛋白2+以上割合 (covariate is now the proportion with dipstick proteinuria >=2+; estimation otherwise unchanged)"
+   ],
+   "e1_kit_copy_sha256": "ccbdc70cc107b599e5aaebeb51adba9478a304fc46faf109025d5c15389562b7"
+  },
+  {
+   "file": "_lib/06_report.R",
+   "base_copy_sha256": "dc03cc2e46b8f776485139aae5d4c7b9580bf46ed564ce78b5fe372347f1d5d6",
+   "copy_sha256": "dc03cc2e46b8f776485139aae5d4c7b9580bf46ed564ce78b5fe372347f1d5d6",
+   "changes": []
+  },
+  {
+   "file": "_setup_A30.R",
+   "base_copy_sha256": "61dc821957697560e90212c909f813c83f8704fff290102046bd8d5c555a51ce",
+   "copy_sha256": "61dc821957697560e90212c909f813c83f8704fff290102046bd8d5c555a51ce",
+   "changes": []
+  },
+  {
+   "file": "_registry_C.R",
+   "base_copy_sha256": "2c4d9d39368cca2191c517014d1efd35ce64fdcd682976577cb2f348024868ba",
+   "copy_sha256": "2c4d9d39368cca2191c517014d1efd35ce64fdcd682976577cb2f348024868ba",
+   "changes": []
+  },
+  {
+   "file": "02_Fig1_超過確率地図.R",
+   "base_copy_sha256": "d1f0a7e9b678e3c6e3debdc98804242624fc21e17cf55123cd1d70e3fdd2eb37",
+   "copy_sha256": "d1f0a7e9b678e3c6e3debdc98804242624fc21e17cf55123cd1d70e3fdd2eb37",
+   "changes": [
+    "publication edit: figure-legend strings / personal path removed (text only)"
+   ]
+  },
+  {
+   "file": "03_Fig2_フォレストプロット.R",
+   "base_copy_sha256": "5d56de41030815065340a7a7b68b267a1bd6a98f013223ae5278ed76079973de",
+   "copy_sha256": "b9d6ac5bb10d12156ef3164d9377fe3e44275b143e1c4ca1197a09f7e0b3d996",
+   "changes": [
+    "publication edit: figure-legend strings / personal path removed (text only)",
+    "2026-10-31 (E1 kit): publication edit, text only: Japanese labels of nephrologists, systolic BP and BMI aligned with Table 2; base hash updated accordingly",
+    "2026-10-31 (after the E1 run): publication edit, text only: Japanese labels of HbA1c (space), JADI and anaemia (full-width parentheses) and urine protein (space) aligned with Table 2; base hash updated accordingly",
+    "2026-11-10 (urine protein 2+ kit): Figure 2 variable 尿蛋白_2plus_pct_z and labels 尿蛋白 2+以上割合 / Proteinuria >=2+ (text and variable name only)"
+   ],
+   "e1_kit_copy_sha256": "5d56de41030815065340a7a7b68b267a1bd6a98f013223ae5278ed76079973de"
+  },
+  {
+   "file": "04_単純傾斜CrI_lincomb.R",
+   "base_copy_sha256": "b1ec6726832789b6fd6c073f9eef89c9666551ade9033bac18d223d8a322c70d",
+   "copy_sha256": "a2803183008ba8f131acc95116384201ad7b35f96ab8277761de644861297385",
+   "changes": [
+    "2026-10-29: section 6-3 (sign-reversal point from a separate posterior sample, seed 20261015) switched off (DO_CROSSOVER <- FALSE); the point is computed by the new step 10 from the draws of step 06"
+   ]
+  },
+  {
+   "file": "05_Fig3_単純傾斜.R",
+   "base_copy_sha256": "3f188c2ea3263a047a82943d009a11e8778e2cde505c7c86f2f30b7c44b81b5a",
+   "copy_sha256": "3f188c2ea3263a047a82943d009a11e8778e2cde505c7c86f2f30b7c44b81b5a",
+   "changes": [
+    "publication edit: figure-legend strings / personal path removed (text only)"
+   ]
+  },
+  {
+   "file": "06_Fig4_同時効果グリッド.R",
+   "base_copy_sha256": "6026e1ed7ca8582e95283b0ed4389a5227fd0763d48e63f04a471b69885db7a5",
+   "copy_sha256": "570a38ea1bf5c99d83daf40116f60c0c144217e550899161b9379554dad54dee",
+   "changes": [
+    "publication edit: figure-legend strings / personal path removed (text only)",
+    "2026-10-29: the posterior draws (C4i, 4,000 draws, seed 20260816) are also saved as 03_outputs/単純傾斜CrI/_事後抽出_C4i_seed20260816.csv for the new steps 10 and 11; no estimate changes"
+   ]
+  },
+  {
+   "file": "07_RQ1補助診断_funnel_過剰分散_Moran.R",
+   "base_copy_sha256": "90a5c9ba86d510ebf702991d11002c4f75fef3b5456bcf1175bf8ed6d8d30ede",
+   "copy_sha256": "90a5c9ba86d510ebf702991d11002c4f75fef3b5456bcf1175bf8ed6d8d30ede",
+   "changes": []
+  },
+  {
+   "file": "08_Tables_LANWPC_docx.R",
+   "base_copy_sha256": "0a0c729740dd6e5d01828ee86ef28fcc741ca22f4397e707c18043a28abeddf4",
+   "copy_sha256": "01614c93079aa6cb23b7339e0aa0bb6dadf3860d3cb8a210cef8bb732646e318",
+   "changes": [
+    "2026-10-29: footnote marks of the authors' version of 2026-10-24 added (an interval end that rounds to 1·000 in Table 2, or to 1·00 in Table 3, is marked † if the 95% CrI includes 1 and ‡ if it excludes 1, with a footnote and a self-check); Table 3 (joint rate ratios) is shown to two decimals; the reference number of the social-capital framework in the Table 2 footnote follows the article (17); no estimate changed",
+    "2026-10-31 (E1 kit): text only: footnote of the joint rate-ratio table corrected (cells span ±0·5 SD around grid points, so the tabulated range reaches ±2·5 SD, not +2 SD); no estimate changed",
+    "2026-10-31 (E1 kit): self-check fixed: a point estimate that rounds to 1·000 is no longer reported as an unmarked interval end (only interval ends are checked); no estimate changed",
+    "2026-11-10 (urine protein 2+ kit): table rows use 尿蛋白_2plus_pct_z and labels 尿蛋白 2+以上割合 / Proteinuria >=2+ (coefficient table and variable-definition table; text and variable name only)"
+   ],
+   "e1_kit_copy_sha256": "231ee0f568abccc73f696eb4d22492dcaa62765f64501d483f78619124ffd9d0"
+  },
+  {
+   "file": "09_TableS4_時空間構造選択_WAIC.R",
+   "base_copy_sha256": "deeccd024fddc31986955a3f27a4f63a595ad297ab3663195bc120c3fe470e48",
+   "copy_sha256": "deeccd024fddc31986955a3f27a4f63a595ad297ab3663195bc120c3fe470e48",
+   "changes": []
+  },
+  {
+   "file": "01_主分析_BYM2_eGFR30.R",
+   "base_copy_sha256": "7e89a91dfbaf7f1113e733727313820ab5f5b3c9f2d72dcc1094397a1a8c278b",
+   "copy_sha256": "7e89a91dfbaf7f1113e733727313820ab5f5b3c9f2d72dcc1094397a1a8c278b",
+   "changes": []
+  },
+  {
+   "file": "10_符号反転点_共通抽出.R",
+   "base_copy_sha256": "046ddf7d12f3cd48a6e74021694e74073d9ce9445f95597925a2874b0c4597e5",
+   "copy_sha256": "046ddf7d12f3cd48a6e74021694e74073d9ce9445f95597925a2874b0c4597e5",
+   "changes": [
+    "new step (2026-10-29, not in the validated base): sign-reversal point (-b_ph/b_ix) from the draws saved by step 06; replaces section 6-3 of step 04"
+   ]
+  },
+  {
+   "file": "11_RERI_加法交互作用.R",
+   "base_copy_sha256": "aeb8d050f92dc29d294f9e30a994f0ad3fc6899d0a79fdde02748d7e6cd64d57",
+   "copy_sha256": "aeb8d050f92dc29d294f9e30a994f0ad3fc6899d0a79fdde02748d7e6cd64d57",
+   "changes": [
+    "new step (2026-10-29, not in the validated base): RERI and the rate ratios of the four combinations from the draws saved by step 06 (appendix Table S5)"
+   ]
+  },
+  {
+   "file": "12_2乗項_交互作用確認.R",
+   "base_copy_sha256": "e755656457d7eef08ab73a47414d0d4126dae8bf6d4a344dd2e5938f3b0210de",
+   "copy_sha256": "e755656457d7eef08ab73a47414d0d4126dae8bf6d4a344dd2e5938f3b0210de",
+   "changes": [
+    "new post-hoc step (2026-10-29, not in the validated base; run with --posthoc): re-estimation of C4i with squared terms (Q0, Q1, Q2)"
+   ]
+  }
+ ]
+}

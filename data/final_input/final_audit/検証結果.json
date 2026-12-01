@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "datasets": 26,
+  "rows_per_csv": 2010,
+  "columns_per_csv": 111,
+  "final_checks": 1406,
+  "weight_recalculation_checks": 306,
+  "multiple_imputations": 20,
+  "Q01_response_subtotals": 8040,
+  "Q01_suppressed_subtotals": 0,
+  "Q01_weights": "year x sex actual published yes+no totals",
+  "uptake_policy": "full precision numerator/2020 census population *100, pooled R-compatible z with ddof=1",
+  "clinical_covariates_same_method_as_outcome": true,
+  "method5_method6_max_subtotal_difference": 5.684341886080802e-14,
+  "models_fitted": false
+}
