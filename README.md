@@ -27,12 +27,14 @@ data/
   raw_ndb_open_data/       list of the 78 published NDB Open Data Excel tables used to build the dataset (with SHA-256); the Excel files are not included
   table1_inputs/           auxiliary area-level tables read by the Table 1 script
 code/
-  main_analysis/           models C4 / C4i, Figures 1–3, appendix Figure S1, Table 2, appendix Tables S2 and S5, post-hoc squared-term check
+  main_analysis/           models C4 / C4i, Figures 2–3, appendix Figure S1, Table 2, appendix Tables S2 and S5, post-hoc squared-term check
+  figure1/                 Figure 1 (relative risk and exceedance probability with the national average as reference)
   sensitivity_S2_S3/       appendix Tables S3 (prior distributions) and S4 (outcome of four areas set to missing)
   extra_models/            appendix Table S6 (unadjusted models and models without the clinical covariates)
   table1/                  Table 1 (characteristics of the areas and examinees)
 reference_outputs/         result tables of the authors' runs (the source of the numbers in the article)
   main_analysis_run/       coefficient tables, model input, Word tables, posterior draws and draw-based values, figure PDFs (English)
+  figure1/                 Figure 1: area-level values (`01_全国平均基準_335圏.csv`), summary, `Fig1_en.pdf`, legend
   sensitivity_S2_S3_run/   appendix Tables S3 and S4
   extra_models_run/        appendix Table S6
   table1/                  Table 1
@@ -55,10 +57,12 @@ Some code and file names keep the numbering of an earlier draft; this table give
 |---|---|---|
 | Table 1 | `code/table1/table1_baseline.R` | `reference_outputs/table1/` (`Table1_表示値_*.csv` = displayed values, `Table1_数値_*.csv` = numbers) |
 | Table 2 | main kit, step 01 (estimates) and step 08 (Word table) | `main_analysis_run/02_one_agefloor/03_outputs/01_全係数_ロング_eGFR30.csv` (round the log-scale columns), `Tables/` |
-| Figure 1 | main kit, step 02 | `03_outputs/Fig1_A30/` (`01_超過確率_RR中央値_*.csv`, `Fig1_en.pdf`) |
+| Figure 1 | `code/figure1/` (section 4, step 5) | `reference_outputs/figure1/` (`01_全国平均基準_335圏.csv`: columns `全国_*` = national-average reference used in the article; `Fig1_en.pdf`) |
 | Figure 2 | main kit, step 03 | `03_outputs/Fig2_A30/` |
 | Figure 3 | main kit, steps 04, 06, 10 and 05 | `03_outputs/Fig3_A30/`, `03_outputs/単純傾斜CrI/11_*`, `14_符号反転点_eGFR30.csv` |
 | Appendix Table S2 (WAIC of five covariate-free space–time structures) | main kit, step 02 (saved); step 09 prints the formatted table | `03_outputs/Fig1_A30/00_WAIC構造比較_共変量なし_eGFR30_A30.csv` |
+
+**Figure 1 and step 02.** Step 02 of the main kit maps the area effect exp(u_i) relative to the *average area* (the sum-to-zero constraint of the BYM2 term) and writes it to `03_outputs/Fig1_A30/01_超過確率_RR中央値_eGFR30_A30.csv` (199 / 37 / 99 areas above / undetermined / below). The article uses the *national average* as reference: `code/figure1/01_national_reference_exceedance.R` re-fits the same covariate-free model (S4: BYM2 + RW1 + Type I interaction) and obtains exp(α + u_i) with INLA linear combinations; because the expected counts are internally standardised (Σ E = Σ y in every year), α + u_i = 0 is the national average. This gives 103 / 56 / 176 areas with P(RR > 1) > 0·8 / 0·2–0·8 / < 0·2 and a median relative risk of 0·96 (IQR 0·79–1·06, range 0·23–1·71). The script stops unless it reproduces the step-02 classification of the same run. The shipped values were computed on the authors' PC from a main-analysis run with identical outcome counts and expected counts (S4 uses no covariates); re-running the script on `reference_outputs/main_analysis_run` reproduced every area's class, with differences of at most 0·0004 in the probabilities and relative risks.
 | Appendix Table S3 (prior distributions) | sensitivity kit, part `S2` | `sensitivity_S2_S3_run/results/S2_*`, `表S2_S3_*.docx` |
 | Appendix Table S4 (outcome of four areas of one prefecture set to missing) | sensitivity kit, part `S3` | `sensitivity_S2_S3_run/results/S3_*`, `表S2_S3_*.docx` |
 | Appendix Table S5, upper block (joint rate ratios) and Figure S1 | main kit, step 06 (`Fig4` in the names) and step 08 (`Table 3` in the Word tables) | `03_outputs/単純傾斜CrI/22_*`, `23_*`, `03_outputs/Fig4_A30/` |
@@ -102,6 +106,10 @@ Rscript --vanilla code/extra_models/00_run_extra.R                          # op
 
 # 4. Table 1; needs a COMPLETED run of step 1
 Rscript --vanilla code/table1/table1_baseline.R code/main_analysis/runs/<timestamp> code/table1/outputs
+
+# 5. Figure 1 (national-average reference); default input reference_outputs/main_analysis_run, or give your own run (about 1 minute)
+Rscript --vanilla code/figure1/01_national_reference_exceedance.R [code/main_analysis/runs/<timestamp>] [code/figure1/outputs]
+Rscript --vanilla code/figure1/02_draw_figure1.R [code/figure1/outputs]      # writes code/figure1/outputs/figure1/Fig1_en.pdf, Fig1_ja.pdf and the legends
 ```
 
 On Windows the same can be started with `.\launch.ps1 -Mode check` / `.\launch.ps1 -Mode fit -Figures -Posthoc` in `code/main_analysis`, `.\launch.ps1 -Mode check|fit [-Only S2|S3]` in `code/sensitivity_S2_S3`, and `.\run_extra.ps1 [-CheckOnly]` in `code/extra_models` (if PowerShell refuses to run scripts: `powershell -NoProfile -ExecutionPolicy Bypass -File .\launch.ps1 -Mode check`).
@@ -199,13 +207,14 @@ Parts of the analysis code were written with the assistance of Claude (Anthropic
 
 **内容:** 全国335二次医療圏 × 2018〜2023年度（2,010地域年）の特定健診受診者における eGFR 30 mL/min/1.73 m² 未満の人数を、BYM2（空間）＋RW1（年度）＋Type I 時空間交互作用のポアソンモデル（R-INLA）で解析した、関連論文の主分析（モデル C4、橋渡し型ソーシャルキャピタル×行政保健師数の交互作用を加えた C4i）・感度分析・補足モデルのデータ、Rコード、結果表一式です。共変量の尿蛋白は「2+以上割合」、期待数は各医療圏で公表された性・5歳年齢階級別の人数による間接標準化です。データはすべて公表済みの集計統計で、個票は含みません。
 
-**論文の図表との対応（第2節）:** 表1は `code/table1`、表2・図1〜3・付録の表S2・表S5・図S1と2乗項の確認は `code/main_analysis`、付録の表S3（事前分布）・表S4（1県4医療圏のアウトカムを欠測）は `code/sensitivity_S2_S3`（コード内の名前は S2・S3）、付録の表S6は `code/extra_models` で作られます。論文の数値は `reference_outputs/` の結果表（対数スケールの列から四捨五入）に対応します。
+**論文の図表との対応（第2節）:** 表1は `code/table1`、図1は `code/figure1`（全国平均を基準にした相対リスクと超過確率。主分析のステップ02の地図は「平均的な1圏」が基準の旧版で、論文の図1ではありません）、表2・図2〜3・付録の表S2・表S5・図S1と2乗項の確認は `code/main_analysis`、付録の表S3（事前分布）・表S4（1県4医療圏のアウトカムを欠測）は `code/sensitivity_S2_S3`（コード内の名前は S2・S3）、付録の表S6は `code/extra_models` で作られます。論文の数値は `reference_outputs/` の結果表（対数スケールの列から四捨五入）に対応します。
 
 **使い方（第4節）:** リポジトリの直下で次の順に実行します。
 1. `python verification/verify_package.py`（ファイルの完全性の確認）と `Rscript --vanilla verification/reproduce_draw_based_values.R`（同梱の事後抽出から論文の符号反転点・表S5・図S1の値を再計算）
 2. `Rscript --vanilla code/main_analysis/00_run.R --check`、続けて `--fit --figures --posthoc`
 3. `code/sensitivity_S2_S3/00_run.R`（既定では同梱の参照結果と比較）
 4. `code/extra_models/00_run_extra.R`、`code/table1/table1_baseline.R`（2の実行が `COMPLETED` になってから）
+5. `code/figure1/01_national_reference_exceedance.R` → `02_draw_figure1.R`（図1。既定では同梱の参照結果を入力にします）
 
 Windows では各キットの `launch.ps1`・`run_extra.ps1` も使えます。結果は実行ごとに `runs/<日時>/` に作られ、`STATUS.txt` が `COMPLETED` で始まるものだけを使ってください。R-INLAは環境によって末尾の桁が動くため、固定効果は対数スケールで0.002程度までの差が出ます（第5節）。
 
